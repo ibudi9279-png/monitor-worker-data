@@ -1,17 +1,17 @@
 {
- "updated": "13 Des 2026, 01:46 WIB",
+ "updated": "13 Des 2026, 01:52 WIB",
  "kurs": 16800,
- "aktif": 2,
+ "aktif": 9,
  "totalAkun": 13,
- "pause": 11,
+ "pause": 4,
  "tugasApi": 32,
  "tugasManual": 15,
- "pendapatanTotal": 0.0309,
+ "pendapatanTotal": 0.0305,
  "pendapatanApi": 0,
- "pendapatanManual": 0.0309,
+ "pendapatanManual": 0.0305,
  "dicairkan": 1.13,
  "antreAmt": 1.09,
- "saldoGas": 0.2199,
+ "saldoGas": 0.271,
  "penarikan": "#673516 $1,09 antre pencairan",
  "penarikanList": [
   {
@@ -61,64 +61,64 @@
   {
    "name": "@akntb40",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 01:42 WIB"
    ]
   },
   {
    "name": "@akntb50",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 01:42 WIB"
    ]
   },
   {
    "name": "@ibudi9279",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 01:42 WIB"
    ]
   },
   {
    "name": "@akntb60",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 01:42 WIB"
    ]
   },
   {
    "name": "@akntb70",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 01:42 WIB"
    ]
   },
   {
    "name": "@akntb80",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 01:42 WIB"
    ]
   },
   {
    "name": "@akntb90",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 01:42 WIB"
    ]
   },
   {
@@ -127,8 +127,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, satu-satunya API aktif",
-    "[00:42:00] [IG] Ronde 6 tugas: 0 diterbitkan (account_limit)"
+    "[01:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 01:42 WIB"
    ]
   },
   {
@@ -137,7 +136,7 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±01:50 WIB"
    ]
   },
   {
@@ -146,7 +145,7 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±03:43 WIB"
    ]
   },
   {
@@ -155,7 +154,7 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±04:55 WIB"
    ]
   },
   {
@@ -164,18 +163,18 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[00:42:00] [IG] Terkonfirmasi, pause refusals, tunggu pulih"
+    "[01:42:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±02:33 WIB"
    ]
   },
   {
    "name": "@deskura.id",
    "kind": "IG:FLW MANUAL",
    "status": "JALAN",
-   "earn": 0.0309,
+   "earn": 0.0305,
    "ok": 15,
    "log": [
-    "[23:56:00] [IG] Batch 84 selesai 15/15 - $0,0309 (1 Paid, 14 On review)",
-    "[23:56:00] [IG] Saldo $0,2199, penarikan #673516 $1,09 antre, Batch 85 mulai ≥00:16 WIB"
+    "[01:13:00] [IG] Batch 85 selesai 15/15 - $0,0305 (11 Paid, 4 On review)",
+    "[01:13:00] [IG] Saldo $0,271, penarikan #673516 $1,09 antre, Batch 86 mulai ≥01:33 WIB"
    ]
   }
  ]
