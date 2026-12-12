@@ -1,5 +1,5 @@
 {
- "updated": "13 Des 2026, 06:12 WIB",
+ "updated": "13 Des 2026, 06:17 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -136,7 +136,8 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[05:42:00] [IG] Tugas follow diterbitkan ronde 05:42 WIB"
+    "[05:42:00] [IG] Tugas follow diterbitkan ronde 05:42 WIB",
+    "[06:02:00] [IG] Challenge verifikasi manusia, follow tertahan ronde 06:02 WIB"
    ]
   },
   {
