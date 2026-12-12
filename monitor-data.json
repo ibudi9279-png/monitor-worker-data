@@ -1,10 +1,10 @@
 {
- "updated": "13 Des 2026, 04:01 WIB",
+ "updated": "13 Des 2026, 04:07 WIB",
  "kurs": 16800,
- "aktif": 10,
+ "aktif": 11,
  "totalAkun": 13,
- "pause": 3,
- "tugasApi": 33,
+ "pause": 2,
+ "tugasApi": 34,
  "tugasManual": 15,
  "pendapatanTotal": 0.0309,
  "pendapatanApi": 0,
@@ -136,16 +136,16 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[03:42:00] [IG] Kena verifikasi manusia Instagram - perlu verifikasi sebelum follow lagi"
+    "[04:02:00] [IG] Kena verifikasi manusia Instagram - perlu verifikasi sebelum follow lagi"
    ]
   },
   {
    "name": "@akntb120",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[03:42:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±03:43 WIB"
+    "[04:02:00] [IG] Pulih dari pause, follow berhasil, dilaporkan on_check $0,0016 (dibekukan 24-48 jam)"
    ]
   },
   {
@@ -154,7 +154,7 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[03:42:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±04:55 WIB"
+    "[04:02:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±04:55 WIB"
    ]
   },
   {
