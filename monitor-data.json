@@ -1,9 +1,9 @@
 {
- "updated": "13 Des 2026, 05:46 WIB",
+ "updated": "13 Des 2026, 05:52 WIB",
  "kurs": 16800,
- "aktif": 12,
+ "aktif": 13,
  "totalAkun": 13,
- "pause": 1,
+ "pause": 0,
  "tugasApi": 35,
  "tugasManual": 15,
  "pendapatanTotal": 0.0306,
@@ -64,7 +64,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -73,7 +73,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -82,7 +82,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -91,7 +91,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -100,7 +100,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -109,7 +109,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -118,7 +118,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -127,16 +127,16 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
    "name": "@akntb110",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[05:22:00] [IG] Tugas terbit, follow terblokir verifikasi manusia Instagram - perlu verifikasi Indra"
+    "[05:42:00] [IG] Tugas follow diterbitkan ronde 05:42 WIB"
    ]
   },
   {
@@ -145,7 +145,8 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Pulih dari pause, follow berhasil 04:02 WIB, slot kosong ronde 04:42 WIB"
+    "[04:02:00] [IG] Pulih dari pause, follow berhasil on_check",
+    "[05:42:00] [IG] Terkonfirmasi, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -154,7 +155,8 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[05:02:00] [IG] Pulih dari pause, follow berhasil, dilaporkan on_check"
+    "[05:02:00] [IG] Pulih dari pause, follow berhasil, dilaporkan on_check",
+    "[05:42:00] [IG] Terkonfirmasi, slot kosong ronde 05:42 WIB"
    ]
   },
   {
@@ -163,7 +165,7 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 04:42 WIB"
+    "[05:42:00] [IG] Terkonfirmasi, aktif, slot kosong ronde 05:42 WIB"
    ]
   },
   {
