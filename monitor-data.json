@@ -1,5 +1,5 @@
 {
- "updated": "13 Des 2026, 04:26 WIB",
+ "updated": "13 Des 2026, 04:32 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -136,7 +136,7 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[04:02:00] [IG] Kena verifikasi manusia Instagram - perlu verifikasi sebelum follow lagi"
+    "[04:22:00] [IG] Kena verifikasi manusia Instagram - perlu verifikasi sebelum follow lagi"
    ]
   },
   {
@@ -154,7 +154,7 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[04:02:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±04:55 WIB"
+    "[04:22:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±04:54 WIB"
    ]
   },
   {
