@@ -1,17 +1,17 @@
 {
- "updated": "13 Des 2026, 05:21 WIB",
+ "updated": "13 Des 2026, 05:27 WIB",
  "kurs": 16800,
- "aktif": 11,
+ "aktif": 12,
  "totalAkun": 13,
- "pause": 2,
- "tugasApi": 34,
+ "pause": 1,
+ "tugasApi": 35,
  "tugasManual": 15,
- "pendapatanTotal": 0.0303,
+ "pendapatanTotal": 0.0335,
  "pendapatanApi": 0,
- "pendapatanManual": 0.0303,
+ "pendapatanManual": 0.0335,
  "dicairkan": 1.13,
  "antreAmt": 1.09,
- "saldoGas": 0.353,
+ "saldoGas": 0.4128,
  "penarikan": "#673516 $1,09 antre pencairan",
  "penarikanList": [
   {
@@ -136,7 +136,7 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Tugas terbit, follow terblokir verifikasi manusia Instagram - perlu verifikasi Indra"
+    "[05:22:00] [IG] Tugas terbit, follow terblokir verifikasi manusia Instagram - perlu verifikasi Indra"
    ]
   },
   {
@@ -151,10 +151,10 @@
   {
    "name": "@akntb130",
    "kind": "IG:FLW",
-   "status": "PAUSE",
+   "status": "JALAN",
    "earn": null,
    "log": [
-    "[04:42:00] [IG] Terkonfirmasi, pause refusals, perkiraan pulih ±04:54 WIB"
+    "[05:02:00] [IG] Pulih dari pause, follow berhasil, dilaporkan on_check"
    ]
   },
   {
@@ -170,11 +170,11 @@
    "name": "@deskura.id",
    "kind": "IG:FLW MANUAL",
    "status": "JALAN",
-   "earn": 0.0303,
+   "earn": 0.0335,
    "ok": 15,
    "log": [
-    "[04:17:00] [IG] Batch 89 selesai 15/15 follow",
-    "[04:17:00] [IG] Saldo $0,353, penarikan #673516 $1,09 antre, Batch 90 mulai ≥04:37 WIB"
+    "[05:01:00] [IG] Batch 90 selesai 15/15 follow",
+    "[05:01:00] [IG] Saldo $0,4128, penarikan #673516 $1,09 antre, Batch 91 mulai ≥05:21 WIB"
    ]
   }
  ]
