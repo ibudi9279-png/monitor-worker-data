@@ -1,17 +1,17 @@
 {
-  "updated": "12 Des 2026, 20:46 WIB",
+  "updated": "12 Des 2026, 20:52 WIB",
   "kurs": 16800,
   "aktif": 2,
   "totalAkun": 13,
   "pause": 11,
   "tugasApi": 32,
   "tugasManual": 15,
-  "pendapatanTotal": 0.0604,
+  "pendapatanTotal": 0.0323,
   "pendapatanApi": 0,
-  "pendapatanManual": 0.0604,
+  "pendapatanManual": 0.0323,
   "dicairkan": 1.13,
   "antreAmt": 1.09,
-  "saldoGas": 0.0904,
+  "saldoGas": 0.1362,
   "penarikan": "#673516 $1,09 antre pencairan",
   "penarikanList": [
     {
@@ -64,7 +64,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -73,7 +73,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -82,7 +82,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -91,7 +91,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -100,7 +100,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -109,7 +109,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -118,7 +118,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -127,8 +127,8 @@
       "status": "JALAN",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Terkonfirmasi, satu-satunya API aktif",
-        "[20:22:00] [IG] Ronde 6 tugas: belum dapat tugas (account_limit)"
+        "[20:42:00] [IG] Terkonfirmasi, satu-satunya API aktif",
+        "[20:42:00] [IG] Ronde 6 tugas: belum dapat tugas (account_limit)"
       ]
     },
     {
@@ -137,7 +137,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -146,7 +146,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -155,7 +155,7 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
@@ -164,18 +164,18 @@
       "status": "PAUSE",
       "earn": null,
       "log": [
-        "[20:22:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
+        "[20:42:00] [IG] Pause refusals, coba lagi ±01:00-05:00"
       ]
     },
     {
       "name": "@deskura.id",
       "kind": "IG:FLW MANUAL",
       "status": "JALAN",
-      "earn": 0.0604,
+      "earn": 0.0323,
       "ok": 15,
       "log": [
-        "[19:47:00] [IG] Batch 80 selesai 15/15",
-        "[19:49:00] [IG] Batch 81 berjalan"
+        "[20:38:00] [IG] Batch 81 selesai 15/15 - $0,0323",
+        "[20:38:00] [IG] Saldo $0,1362, Batch 82 mulai ≥20:58 WIB"
       ]
     }
   ]
