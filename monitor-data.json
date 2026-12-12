@@ -1,5 +1,5 @@
 {
-  "updated": "12 Des 2026, 21:27 WIB",
+  "updated": "12 Des 2026, 21:34 WIB",
   "kurs": 16800,
   "aktif": 2,
   "totalAkun": 13,
@@ -127,8 +127,8 @@
       "status": "JALAN",
       "earn": null,
       "log": [
-        "[20:42:00] [IG] Terkonfirmasi, satu-satunya API aktif",
-        "[20:42:00] [IG] Ronde 6 tugas: belum dapat tugas (account_limit)"
+        "[21:22:00] [IG] Terkonfirmasi, satu-satunya API aktif",
+        "[21:22:00] [IG] Ronde 6 tugas: belum dapat tugas (account_limit)"
       ]
     },
     {
