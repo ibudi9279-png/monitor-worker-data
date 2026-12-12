@@ -1,5 +1,5 @@
 {
- "updated": "13 Des 2026, 02:47 WIB",
+ "updated": "13 Des 2026, 02:52 WIB",
  "kurs": 16800,
  "aktif": 10,
  "totalAkun": 13,
@@ -11,7 +11,7 @@
  "pendapatanManual": 0.03,
  "dicairkan": 1.13,
  "antreAmt": 1.09,
- "saldoGas": 0.2912,
+ "saldoGas": 0.2976,
  "penarikan": "#673516 $1,09 antre pencairan",
  "penarikanList": [
   {
@@ -173,8 +173,8 @@
    "earn": 0.03,
    "ok": 15,
    "log": [
-    "[01:54:00] [IG] Batch 86 selesai 15/15 - $0,0300 (6 Paid, 9 On review)",
-    "[01:54:00] [IG] Saldo $0,2912, penarikan #673516 $1,09 antre, Batch 87 mulai ≥02:14 WIB"
+    "[02:48:00] [IG] Batch 87 selesai 15/15 follow",
+    "[02:48:00] [IG] Saldo $0,2976, penarikan #673516 $1,09 antre, Batch 88 mulai ≥03:08 WIB"
    ]
   }
  ]
