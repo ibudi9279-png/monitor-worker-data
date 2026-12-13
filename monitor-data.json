@@ -1,10 +1,10 @@
 {
- "updated": "13 Des 2026, 17:36 WIB",
+ "updated": "13 Des 2026, 17:42 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
  "pause": 0,
- "tugasApi": 41,
+ "tugasApi": 46,
  "tugasManual": 15,
  "pendapatanTotal": 0.0303,
  "pendapatanApi": 0,
@@ -64,7 +64,8 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB"
+    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB"
    ]
   },
   {
@@ -73,7 +74,8 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB"
+    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB"
    ]
   },
   {
@@ -82,7 +84,8 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB"
+    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB"
    ]
   },
   {
@@ -118,7 +121,8 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB"
+    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB"
    ]
   },
   {
@@ -146,7 +150,8 @@
     "[11:42:00] [IG] Tugas diterbitkan ronde 11:42 WIB, dilewati pengawal challenge",
     "[12:42:00] [IG] Tugas diterbitkan ronde 12:42 WIB, dilewati pengawal challenge",
     "[13:42:00] [IG] Tugas diterbitkan ronde 13:42 WIB, dilewati pengawal challenge",
-    "[16:42:00] [IG] Tugas diterbitkan ronde 16:42 WIB, dilewati pengawal challenge"
+    "[16:42:00] [IG] Tugas diterbitkan ronde 16:42 WIB, dilewati pengawal challenge",
+    "[17:22:00] [IG] Dilewati pengawal challenge ronde 17:22 WIB"
    ]
   },
   {
@@ -175,7 +180,8 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[09:02:00] [IG] Tugas diterbitkan ronde 09:02 WIB"
+    "[09:02:00] [IG] Tugas diterbitkan ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB"
    ]
   },
   {
