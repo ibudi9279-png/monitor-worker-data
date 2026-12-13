@@ -1,14 +1,14 @@
 {
- "updated": "14 Des 2026, 03:11 WIB",
+ "updated": "14 Des 2026, 03:17 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
  "pause": 0,
  "tugasApi": 53,
  "tugasManual": 15,
- "pendapatanTotal": 0.0307,
+ "pendapatanTotal": 0.0321,
  "pendapatanApi": 0,
- "pendapatanManual": 0.0307,
+ "pendapatanManual": 0.0321,
  "dicairkan": 2.22,
  "antreAmt": 0.87,
  "saldoGas": 0.1395,
@@ -80,7 +80,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -99,7 +100,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -117,7 +119,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -134,7 +137,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -151,7 +155,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -168,7 +173,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -187,7 +193,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -204,7 +211,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -237,7 +245,8 @@
     "[01:03:00] [IG] Tugas follow diterbitkan ronde 01:03 WIB",
     "[01:42:00] [IG] Tugas follow diterbitkan ronde 01:42 WIB, satu-satunya tugas ronde ini",
     "[02:22:00] [IG] Tugas follow diterbitkan ronde 02:22 WIB, satu-satunya tugas ronde ini",
-    "[02:42:00] [IG] Tugas follow diterbitkan ronde 02:42 WIB, satu-satunya tugas ronde ini"
+    "[02:42:00] [IG] Tugas follow diterbitkan ronde 02:42 WIB, satu-satunya tugas ronde ini",
+    "[03:02:00] [IG] Tugas follow diterbitkan ronde 03:02 WIB, satu-satunya tugas ronde ini"
    ]
   },
   {
@@ -257,7 +266,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -276,7 +286,8 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
@@ -295,18 +306,19 @@
     "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
     "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
     "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
-    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip"
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip"
    ]
   },
   {
    "name": "@deskura.id",
    "kind": "IG:FLW MANUAL",
    "status": "JALAN",
-   "earn": 0.0307,
+   "earn": 0.0321,
    "ok": 15,
    "log": [
-    "[02:33:00] [IG] Batch 109 selesai 15/15 follow, $0,0307 (15 On review)",
-    "[02:33:00] [IG] Penarikan #714591 $0,87 dalam antrean, saldo $0,1395, Batch 110 boleh mulai ≥02:53 WIB"
+    "[03:07:00] [IG] Batch 110 selesai 15/15 follow, $0,0321 (15 On review)",
+    "[03:07:00] [IG] Penarikan #714591 $0,87 dalam antrean, saldo $0,1395, Batch 111 boleh mulai ≥03:27 WIB"
    ]
   }
  ]
