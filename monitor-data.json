@@ -1,5 +1,5 @@
 {
- "updated": "14 Des 2026, 06:47 WIB",
+ "updated": "14 Des 2026, 06:52 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -11,7 +11,7 @@
  "pendapatanManual": 0.0304,
  "dicairkan": 3.09,
  "antreAmt": 0.24,
- "saldoGas": 0.0423,
+ "saldoGas": 0.0911,
  "penarikan": "#723488 $0,24 antre pencairan",
  "penarikanList": [
   {
@@ -335,8 +335,8 @@
    "earn": 0.0304,
    "ok": 15,
    "log": [
-    "[05:58:00] [IG] Batch 114 selesai 15/15 follow, $0,0304 (1 Paid, 14 On review)",
-    "[05:58:00] [IG] Penarikan #714591 $0,87 cair, baru #723488 $0,24 antre, saldo $0,0423, Batch 115 boleh mulai 06:18 WIB"
+    "[06:50:00] [IG] Batch 115 selesai 15/15 follow, $0,0304 (2 Paid, 13 On review)",
+    "[06:50:00] [IG] Penarikan #723488 $0,24 masih antre, saldo $0,0911, Batch 116 boleh mulai 07:10 WIB"
    ]
   }
  ]
