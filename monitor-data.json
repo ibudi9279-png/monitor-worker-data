@@ -1,5 +1,5 @@
 {
- "updated": "13 Des 2026, 20:46 WIB",
+ "updated": "13 Des 2026, 20:51 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -66,7 +66,7 @@
    "log": [
     "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
     "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -77,7 +77,7 @@
    "log": [
     "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
     "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -88,7 +88,7 @@
    "log": [
     "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
     "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -98,7 +98,7 @@
    "earn": null,
    "log": [
     "[09:02:00] [IG] Terkonfirmasi, aktif, tidak diberi tugas ronde 09:02 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -108,7 +108,7 @@
    "earn": null,
    "log": [
     "[09:02:00] [IG] Terkonfirmasi, aktif, tidak diberi tugas ronde 09:02 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -118,7 +118,7 @@
    "earn": null,
    "log": [
     "[09:02:00] [IG] Terkonfirmasi, aktif, tidak diberi tugas ronde 09:02 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -129,7 +129,7 @@
    "log": [
     "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
     "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -139,7 +139,7 @@
    "earn": null,
    "log": [
     "[09:02:00] [IG] Terkonfirmasi, aktif, tidak diberi tugas ronde 09:02 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -174,7 +174,7 @@
     "[04:02:00] [IG] Pulih dari pause, follow berhasil on_check",
     "[09:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:22 WIB",
     "[17:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:42 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -186,7 +186,7 @@
     "[05:02:00] [IG] Pulih dari pause, follow berhasil, dilaporkan on_check",
     "[09:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:22 WIB",
     "[17:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:42 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -197,7 +197,7 @@
    "log": [
     "[09:02:00] [IG] Tugas diterbitkan ronde 09:02 WIB",
     "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
-    "[19:22:00] [IG] Slot kosong ronde 19:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
    ]
   },
   {
@@ -208,7 +208,7 @@
    "ok": 15,
    "log": [
     "[20:11:00] [IG] Batch 103 selesai 15/15 follow, $0,0348 (15 On review)",
-    "[20:11:00] [IG] Saldo $0,8134, penarikan #673516 $1,09 antre, Batch 104 mulai ≥20:31 WIB"
+    "[20:11:00] [IG] Saldo $0,8134, penarikan #673516 $1,09 antre, Batch 104 boleh mulai ≥20:31 WIB, menunggu hasil"
    ]
   }
  ]
