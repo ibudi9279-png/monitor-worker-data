@@ -1,5 +1,5 @@
 {
- "updated": "14 Des 2026, 22:31 WIB",
+ "updated": "14 Des 2026, 22:36 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -366,7 +366,7 @@
    "ok": 15,
    "log": [
     "[21:38:00] [IG] Batch 127 selesai 15/15 follow, $0,0302 (0 Paid, 15 On review)",
-    "[22:22:00] [IG] Penarikan #745035 $0,43 masih antre, saldo $0,0278, batch berikutnya boleh mulai 22:42 WIB"
+    "[22:22:00] [IG] Batch 128 selesai 15/15 follow, $0,0301 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,0278, batch berikutnya boleh mulai 22:42 WIB"
    ]
   }
  ]
