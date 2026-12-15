@@ -1,5 +1,5 @@
 {
- "updated": "15 Des 2026, 22:26 WIB",
+ "updated": "15 Des 2026, 22:33 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -108,7 +108,8 @@
     "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
     "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
     "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
-    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip",
+    "[22:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:22 WIB"
    ]
   },
   {
@@ -297,7 +298,8 @@
     "[03:02:00] [IG] Tugas follow diterbitkan ronde 03:02 WIB, satu-satunya tugas ronde ini",
     "[05:22:00] [IG] Dilewati pengawal challenge ronde 05:22 WIB",
     "[09:02:00] [IG] Dilewati pengawal challenge ronde 09:02 WIB",
-    "[09:22:00] [IG] Dilewati pengawal challenge ronde 09:22 WIB"
+    "[09:22:00] [IG] Dilewati pengawal challenge ronde 09:22 WIB",
+    "[22:22:00] [IG] Dilewati pengawal challenge ronde 22:22 WIB"
    ]
   },
   {
@@ -321,7 +323,8 @@
     "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
     "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
     "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
-    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip",
+    "[22:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:22 WIB"
    ]
   },
   {
@@ -344,7 +347,8 @@
     "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
     "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
     "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
-    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip",
+    "[22:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:22 WIB"
    ]
   },
   {
@@ -367,7 +371,8 @@
     "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
     "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
     "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
-    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip",
+    "[22:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:22 WIB"
    ]
   },
   {
