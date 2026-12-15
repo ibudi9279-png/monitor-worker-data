@@ -1,18 +1,415 @@
 {
-  "updated": "2026-12-16 03:33:05 WIB",
-  "kurs": 16800,
-  "aktif": true,
-  "totalAkun": 13,
-  "pause": false,
-  "tugasApi": 0,
-  "tugasManual": 0,
-  "pendapatanTotal": 0,
-  "pendapatanApi": 0,
-  "pendapatanManual": 0,
-  "dicairkan": 0,
-  "antreAmt": 0,
-  "saldoGas": 0,
-  "penarikan": 0,
-  "penarikanList": [],
-  "workers": []
+ "updated": "16 Des 2026, 03:37 WIB",
+ "kurs": 16800,
+ "aktif": 13,
+ "totalAkun": 13,
+ "pause": 0,
+ "tugasApi": 53,
+ "tugasManual": 15,
+ "pendapatanTotal": 0.0301,
+ "pendapatanApi": 0,
+ "pendapatanManual": 0.0301,
+ "dicairkan": 5.1,
+ "antreAmt": 0,
+ "saldoGas": 0.0323,
+ "penarikan": "#793645 $0,14 sudah cair, tidak ada antrean",
+ "penarikanList": [
+  {
+   "no": "#793645",
+   "amt": 0.14,
+   "status": "SUKSES",
+   "note": "cair 16 Des 2026"
+  },
+  {
+   "no": "#789082",
+   "amt": 0.14,
+   "status": "SUKSES",
+   "note": "cair 16 Des 2026"
+  },
+  {
+   "no": "#781656",
+   "amt": 0.28,
+   "status": "SUKSES",
+   "note": "cair 15 Des 2026"
+  },
+  {
+   "no": "#770103",
+   "amt": 0.78,
+   "status": "SUKSES",
+   "note": "cair 15 Des 2026"
+  },
+  {
+   "no": "#745035",
+   "amt": 0.43,
+   "status": "SUKSES",
+   "note": "cair 15 Des 2026"
+  },
+  {
+   "no": "#723488",
+   "amt": 0.24,
+   "status": "SUKSES",
+   "note": "cair 14 Des 2026"
+  },
+  {
+   "no": "#714591",
+   "amt": 0.87,
+   "status": "SUKSES",
+   "note": "cair 14 Des 2026"
+  },
+  {
+   "no": "#673516",
+   "amt": 1.09,
+   "status": "SUKSES",
+   "note": "cair 13 Des 2026"
+  },
+  {
+   "no": "#640244",
+   "amt": 0.1,
+   "status": "SUKSES",
+   "note": "cair 12 Des 2026"
+  },
+  {
+   "no": "#640243",
+   "amt": 0.1,
+   "status": "SUKSES",
+   "note": ""
+  },
+  {
+   "no": "#635360",
+   "amt": 0.1,
+   "status": "SUKSES",
+   "note": ""
+  },
+  {
+   "no": "#616251",
+   "amt": 0.12,
+   "status": "SUKSES",
+   "note": ""
+  },
+  {
+   "no": "#613293",
+   "amt": 0.1,
+   "status": "SUKSES",
+   "note": ""
+  },
+  {
+   "no": "Penarikan awal lainnya",
+   "amt": 0.61,
+   "status": "SUKSES",
+   "note": "gabungan"
+  }
+ ],
+ "workers": [
+  {
+   "name": "@akntb40",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:02 WIB",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip",
+    "[22:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:22 WIB"
+   ]
+  },
+  {
+   "name": "@akntb50",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:02 WIB",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+   ]
+  },
+  {
+   "name": "@ibudi9279",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+   ]
+  },
+  {
+   "name": "@akntb60",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Terkonfirmasi, aktif, tidak diberi tugas ronde 09:02 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+   ]
+  },
+  {
+   "name": "@akntb70",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Terkonfirmasi, aktif, tidak diberi tugas ronde 09:02 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+   ]
+  },
+  {
+   "name": "@akntb80",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Terkonfirmasi, aktif, tidak diberi tugas ronde 09:02 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+   ]
+  },
+  {
+   "name": "@akntb90",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:02 WIB",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+   ]
+  },
+  {
+   "name": "@akntb100",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Terkonfirmasi, aktif, tidak diberi tugas ronde 09:02 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip"
+   ]
+  },
+  {
+   "name": "@akntb110",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[08:22:00] [IG] Challenge verifikasi manusia, follow tertahan ronde 08:22 WIB",
+    "[09:02:00] [IG] Challenge verifikasi manusia, follow tertahan ronde 09:02 WIB",
+    "[09:22:00] [IG] Challenge verifikasi manusia, dilewati ronde 09:22 WIB",
+    "[09:42:00] [IG] Tugas diterbitkan ronde 09:42 WIB",
+    "[10:02:00] [IG] Tugas diterbitkan ronde 10:02 WIB",
+    "[10:42:00] [IG] Tugas diterbitkan ronde 10:42 WIB, akun lain slot kosong",
+    "[11:42:00] [IG] Tugas diterbitkan ronde 11:42 WIB, dilewati pengawal challenge",
+    "[12:42:00] [IG] Tugas diterbitkan ronde 12:42 WIB, dilewati pengawal challenge",
+    "[13:42:00] [IG] Tugas diterbitkan ronde 13:42 WIB, dilewati pengawal challenge",
+    "[16:42:00] [IG] Tugas diterbitkan ronde 16:42 WIB, dilewati pengawal challenge",
+    "[17:22:00] [IG] Dilewati pengawal challenge ronde 17:22 WIB",
+    "[17:42:00] [IG] Dilewati pengawal challenge ronde 17:42 WIB",
+    "[19:22:00] [IG] Tugas diterbitkan ronde 19:22 WIB, follow tertahan verifikasi manusia",
+    "[20:22:00] [IG] Tugas diterbitkan ronde 20:22 WIB, follow tertahan verifikasi manusia",
+    "[21:02:00] [IG] Dilewati pengawal challenge ronde 21:02 WIB",
+    "[22:02:00] [IG] Dilewati pengawal challenge ronde 22:02 WIB",
+    "[22:42:00] [IG] Tugas diterbitkan ronde 22:42 WIB, menunggu hasil, verifikasi manusia",
+    "[23:02:00] [IG] Dilewati pengawal challenge ronde 23:02 WIB",
+    "[23:22:00] [IG] Dilewati pengawal challenge ronde 23:22 WIB",
+    "[00:02:00] [IG] Dilewati pengawal challenge ronde 00:02 WIB",
+    "[01:03:00] [IG] Tugas follow diterbitkan ronde 01:03 WIB",
+    "[01:42:00] [IG] Tugas follow diterbitkan ronde 01:42 WIB, satu-satunya tugas ronde ini",
+    "[02:22:00] [IG] Tugas follow diterbitkan ronde 02:22 WIB, satu-satunya tugas ronde ini",
+    "[02:42:00] [IG] Tugas follow diterbitkan ronde 02:42 WIB, satu-satunya tugas ronde ini",
+    "[03:02:00] [IG] Tugas follow diterbitkan ronde 03:02 WIB, satu-satunya tugas ronde ini",
+    "[05:22:00] [IG] Dilewati pengawal challenge ronde 05:22 WIB",
+    "[09:02:00] [IG] Dilewati pengawal challenge ronde 09:02 WIB",
+    "[09:22:00] [IG] Dilewati pengawal challenge ronde 09:22 WIB",
+    "[22:22:00] [IG] Dilewati pengawal challenge ronde 22:22 WIB",
+    "[23:02:00] [IG] Tugas follow diterbitkan ronde 23:02 WIB, hasil belum tercatat"
+   ]
+  },
+  {
+   "name": "@akntb120",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[04:02:00] [IG] Pulih dari pause, follow berhasil on_check",
+    "[09:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:22 WIB",
+    "[17:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:42 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:02 WIB",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip",
+    "[22:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:22 WIB"
+   ]
+  },
+  {
+   "name": "@akntb130",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[05:02:00] [IG] Pulih dari pause, follow berhasil, dilaporkan on_check",
+    "[09:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 09:22 WIB",
+    "[17:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:42 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip",
+    "[22:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:22 WIB"
+   ]
+  },
+  {
+   "name": "@akntb140",
+   "kind": "IG:FLW",
+   "status": "JALAN",
+   "earn": null,
+   "log": [
+    "[09:02:00] [IG] Tugas diterbitkan ronde 09:02 WIB",
+    "[17:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 17:22 WIB",
+    "[21:02:00] [IG] Slot kosong ronde 21:02 WIB, skip",
+    "[22:02:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:02 WIB",
+    "[22:42:00] [IG] Slot kosong ronde 22:42 WIB, skip",
+    "[23:02:00] [IG] Slot kosong ronde 23:02 WIB, skip",
+    "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
+    "[00:02:00] [IG] Slot kosong ronde 00:02 WIB, skip",
+    "[01:42:00] [IG] Slot kosong ronde 01:42 WIB, skip",
+    "[02:22:00] [IG] Slot kosong ronde 02:22 WIB, skip",
+    "[02:42:00] [IG] Slot kosong ronde 02:42 WIB, skip",
+    "[03:02:00] [IG] Slot kosong ronde 03:02 WIB, skip",
+    "[05:22:00] [IG] Slot kosong ronde 05:22 WIB, skip",
+    "[09:02:00] [IG] Slot kosong ronde 09:02 WIB, skip",
+    "[09:22:00] [IG] Tidak diberi tugas ronde 09:22 WIB, skip",
+    "[22:22:00] [IG] Follow berhasil, dilaporkan on_check ronde 22:22 WIB"
+   ]
+  },
+  {
+   "name": "@deskura.id",
+   "kind": "IG:FLW MANUAL",
+   "status": "JALAN",
+   "earn": 0.0301,
+   "ok": 15,
+   "log": [
+    "[19:34:00] [IG] Batch 156 selesai 15/15 follow, $0,0319 (12 Paid, 3 On review); penarikan #770103 $0,78 masih antre, saldo $0,1783, batch berikutnya boleh mulai 19:54 WIB",
+    "[20:09:00] [IG] Batch 157 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); penarikan #770103 $0,78 masih antre, saldo $0,1841, batch berikutnya boleh mulai 20:29 WIB",
+    "[20:49:00] [IG] Batch 158 selesai 15/15 follow, $0,0301 (11 Paid, 4 On review); penarikan #770103 $0,78 masih antre, saldo $0,2425, batch berikutnya boleh mulai 21:09 WIB",
+    "[21:27:00] [IG] Batch 159 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); penarikan #770103 $0,78 masih antre, saldo $0,2425, batch berikutnya boleh mulai 21:47 WIB",
+    "[22:01:00] [IG] Batch 160 selesai 15/15 follow, $0,0302 (8 Paid, 7 On review); #770103 $0,78 cair, penarikan baru #781656 $0,28 antre, saldo $0,017, batch berikutnya boleh mulai 22:21 WIB",
+    "[22:33:00] [IG] Batch 161 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,017, batch berikutnya boleh mulai 22:53 WIB",
+    "[23:03:00] [IG] Batch 162 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,0227, batch berikutnya boleh mulai 23:23 WIB",
+    "[23:38:00] [IG] Batch 163 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,1038, batch berikutnya boleh mulai 23:58 WIB",
+    "[00:13:00] [IG] Batch 164 selesai 15/15 follow, $0,0297 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,1038, batch berikutnya boleh mulai 00:33 WIB",
+    "[00:46:00] [IG] Batch 165 selesai 15/15 follow, $0,0323 (4 Paid, 11 On review); penarikan baru #789082 $0,14 antre, saldo $0,0335, batch berikutnya boleh mulai 01:06 WIB",
+    "[01:19:00] [IG] Batch 166 selesai 15/15 follow, $0,0311 (0 Paid, 15 On review); penarikan #789082 $0,14 masih antre, saldo $0,0359, batch berikutnya boleh mulai 01:39 WIB",
+    "[01:50:00] [IG] Batch 167 selesai 15/15 follow, $0,0300 (9 Paid, 6 On review); penarikan #789082 $0,14 masih antre, saldo $0,1055, batch berikutnya boleh mulai 02:10 WIB",
+    "[02:22:00] [IG] Batch 168 selesai 15/15 follow, $0,0302 (0 Paid, 15 On review); penarikan #789082 $0,14 sudah cair, saldo $0,1055, batch berikutnya boleh mulai 02:42 WIB",
+    "[02:59:00] [IG] Batch 169 selesai 15/15 follow, $0,0315 (8 Paid, 7 On review); penarikan #793645 $0,14 antre, saldo $0,0302, batch berikutnya boleh mulai 03:19 WIB",
+    "[03:31:00] [IG] Batch 170 selesai 15/15 follow, $0,0301 (0 Paid, 15 On review); penarikan #793645 $0,14 sudah cair, saldo $0,0323, batch berikutnya boleh mulai 03:51 WIB"
+   ]
+  }
+ ]
 }
