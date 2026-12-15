@@ -1,5 +1,5 @@
 {
- "updated": "15 Des 2026, 15:56 WIB",
+ "updated": "15 Des 2026, 16:02 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -9,16 +9,22 @@
  "pendapatanTotal": 0.0307,
  "pendapatanApi": 0,
  "pendapatanManual": 0.0307,
- "dicairkan": 3.33,
- "antreAmt": 0.43,
- "saldoGas": 0.7946,
- "penarikan": "#745035 $0,43 antre pencairan",
+ "dicairkan": 3.76,
+ "antreAmt": 0.78,
+ "saldoGas": 0.0146,
+ "penarikan": "#770103 $0,78 antre pencairan",
  "penarikanList": [
+  {
+   "no": "#770103",
+   "amt": 0.78,
+   "status": "ANTRE",
+   "note": "on hold/menunggu payout sejak 15 Des 2026"
+  },
   {
    "no": "#745035",
    "amt": 0.43,
-   "status": "ANTRE",
-   "note": "on hold/menunggu payout sejak 14 Des 2026"
+   "status": "SUKSES",
+   "note": "cair 15 Des 2026"
   },
   {
    "no": "#723488",
@@ -377,7 +383,8 @@
     "[13:14:00] [IG] Batch 147 selesai 15/15 follow, $0,0311 (7 Paid, 8 On review); penarikan #745035 $0,43 masih antre, saldo $0,7006, batch berikutnya boleh mulai 13:34 WIB",
     "[13:51:00] [IG] Batch 148 selesai 15/15 follow, $0,0306 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,7171, batch berikutnya boleh mulai 14:11 WIB",
     "[14:32:00] [IG] Batch 149 selesai 15/15 follow, $0,0304 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,7171, batch berikutnya boleh mulai 14:52 WIB",
-    "[15:11:00] [IG] Batch 150 selesai 15/15 follow, $0,0307 (8 Paid, 7 On review); penarikan #745035 $0,43 masih antre, saldo $0,7946, batch berikutnya boleh mulai 15:31 WIB"
+    "[15:11:00] [IG] Batch 150 selesai 15/15 follow, $0,0307 (8 Paid, 7 On review); penarikan #745035 $0,43 masih antre, saldo $0,7946, batch berikutnya boleh mulai 15:31 WIB",
+    "[15:55:00] [IG] Batch 151 selesai 15/15 follow, $0,0307 (0 Paid, 15 On review); #745035 $0,43 cair, penarikan baru #770103 $0,78 antre, saldo $0,0146, batch berikutnya boleh mulai 16:15 WIB"
    ]
   }
  ]
