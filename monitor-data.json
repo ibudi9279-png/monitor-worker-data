@@ -1,5 +1,5 @@
 {
- "updated": "15 Des 2026, 23:37 WIB",
+ "updated": "15 Des 2026, 23:42 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -11,7 +11,7 @@
  "pendapatanManual": 0.0303,
  "dicairkan": 4.82,
  "antreAmt": 0,
- "saldoGas": 0.0227,
+ "saldoGas": 0.1038,
  "penarikan": "#781656 $0,28 sudah cair, tidak ada antrean",
  "penarikanList": [
   {
@@ -382,7 +382,6 @@
    "earn": 0.0303,
    "ok": 15,
    "log": [
-    "[13:51:00] [IG] Batch 148 selesai 15/15 follow, $0,0306 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,7171, batch berikutnya boleh mulai 14:11 WIB",
     "[14:32:00] [IG] Batch 149 selesai 15/15 follow, $0,0304 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,7171, batch berikutnya boleh mulai 14:52 WIB",
     "[15:11:00] [IG] Batch 150 selesai 15/15 follow, $0,0307 (8 Paid, 7 On review); penarikan #745035 $0,43 masih antre, saldo $0,7946, batch berikutnya boleh mulai 15:31 WIB",
     "[15:55:00] [IG] Batch 151 selesai 15/15 follow, $0,0307 (0 Paid, 15 On review); #745035 $0,43 cair, penarikan baru #770103 $0,78 antre, saldo $0,0146, batch berikutnya boleh mulai 16:15 WIB",
@@ -396,7 +395,8 @@
     "[21:27:00] [IG] Batch 159 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); penarikan #770103 $0,78 masih antre, saldo $0,2425, batch berikutnya boleh mulai 21:47 WIB",
     "[22:01:00] [IG] Batch 160 selesai 15/15 follow, $0,0302 (8 Paid, 7 On review); #770103 $0,78 cair, penarikan baru #781656 $0,28 antre, saldo $0,017, batch berikutnya boleh mulai 22:21 WIB",
     "[22:33:00] [IG] Batch 161 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,017, batch berikutnya boleh mulai 22:53 WIB",
-    "[23:03:00] [IG] Batch 162 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,0227, batch berikutnya boleh mulai 23:23 WIB"
+    "[23:03:00] [IG] Batch 162 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,0227, batch berikutnya boleh mulai 23:23 WIB",
+    "[23:38:00] [IG] Batch 163 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,1038, batch berikutnya boleh mulai 23:58 WIB"
    ]
   }
  ]
