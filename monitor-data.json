@@ -1,5 +1,5 @@
 {
- "updated": "15 Des 2026, 19:22 WIB",
+ "updated": "15 Des 2026, 19:27 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -371,7 +371,6 @@
    "earn": 0.0318,
    "ok": 15,
    "log": [
-    "[06:14:00] [IG] Batch 140 selesai 15/15 follow, $0,0316 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,4639, batch berikutnya boleh mulai 06:34 WIB",
     "[06:48:00] [IG] Batch 141 selesai 15/15 follow, $0,0310 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,4639, batch berikutnya boleh mulai 07:08 WIB",
     "[07:21:00] [IG] Batch 142 selesai 15/15 follow, $0,0308 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,5305, batch berikutnya boleh mulai 07:41 WIB",
     "[08:06:00] [IG] Batch 143 selesai 15/15 follow, $0,0316 (0 Paid, 15 On review); penarikan #745035 $0,43 masih antre, saldo $0,5305, batch berikutnya boleh mulai 08:26 WIB",
@@ -385,7 +384,8 @@
     "[15:55:00] [IG] Batch 151 selesai 15/15 follow, $0,0307 (0 Paid, 15 On review); #745035 $0,43 cair, penarikan baru #770103 $0,78 antre, saldo $0,0146, batch berikutnya boleh mulai 16:15 WIB",
     "[16:40:00] [IG] Batch 152 selesai 15/15 follow, $0,0303 (7 Paid, 8 On review); penarikan #770103 $0,78 masih antre, saldo $0,074, batch berikutnya boleh mulai 17:00 WIB",
     "[17:29:00] [IG] Batch 153 selesai 15/15 follow, $0,0309 (0 Paid, 15 On review); penarikan #770103 $0,78 masih antre, saldo $0,074, batch berikutnya boleh mulai 17:49 WIB",
-    "[18:14:00] [IG] Batch 154 selesai 15/15 follow, $0,0318 (0 Paid, 15 On review); penarikan #770103 $0,78 masih antre, saldo $0,074, batch berikutnya boleh mulai 18:34 WIB"
+    "[18:14:00] [IG] Batch 154 selesai 15/15 follow, $0,0318 (0 Paid, 15 On review); penarikan #770103 $0,78 masih antre, saldo $0,074, batch berikutnya boleh mulai 18:34 WIB",
+    "[19:18:00] [IG] Batch 155 tidak jalan 0/15, Tasks paused lalu Technical works; penarikan #770103 $0,78 masih antre, saldo $0,074"
    ]
   }
  ]
