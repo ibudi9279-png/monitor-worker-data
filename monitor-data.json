@@ -1,17 +1,17 @@
 {
- "updated": "16 Des 2026, 17:06 WIB",
+ "updated": "16 Des 2026, 17:11 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
  "pause": 0,
  "tugasApi": 53,
  "tugasManual": 15,
- "pendapatanTotal": 0.029,
+ "pendapatanTotal": 0.0302,
  "pendapatanApi": 0,
- "pendapatanManual": 0.029,
+ "pendapatanManual": 0.0302,
  "dicairkan": 5.61,
  "antreAmt": 0,
- "saldoGas": 0.0757,
+ "saldoGas": 0.1079,
  "penarikan": "#816266 $0,10 sudah cair, tidak ada antrean",
  "penarikanList": [
   {
@@ -640,7 +640,7 @@
    "name": "@deskura.id",
    "kind": "IG:FLW MANUAL",
    "status": "JALAN",
-   "earn": 0.029,
+   "earn": 0.0302,
    "ok": 15,
    "log": [
     "[22:33:00] [IG] Batch 161 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,017, batch berikutnya boleh mulai 22:53 WIB",
@@ -669,7 +669,8 @@
     "[13:05:00] [IG] Batch 184 selesai 15/15 follow, $0,0312 (7 Paid, 8 On review); penarikan #808955 $0,18 masih antre, saldo $0,081, batch berikutnya boleh mulai 13:25 WIB",
     "[14:24:00] [IG] Batch 185 selesai 15/15 follow, $0,0307 (7 Paid, 8 On review); penarikan #808955 $0,18 sudah cair, saldo $0,1111, batch berikutnya boleh mulai 14:44 WIB",
     "[15:19:00] [IG] Batch 186 selesai 15/15 follow, $0,0309 (5 Paid, 10 On review); penarikan baru #816266 $0,10 dalam antrean, saldo $0,0381, batch berikutnya boleh mulai 15:39 WIB",
-    "[16:10:00] [IG] Batch 187 selesai 15/15 follow, $0,0290 (9 Paid, 6 On review); penarikan #816266 $0,10 sudah cair, saldo $0,0757, dicairkan $5,61, batch berikutnya boleh mulai 16:30 WIB"
+    "[16:10:00] [IG] Batch 187 selesai 15/15 follow, $0,0290 (9 Paid, 6 On review); penarikan #816266 $0,10 sudah cair, saldo $0,0757, dicairkan $5,61, batch berikutnya boleh mulai 16:30 WIB",
+    "[17:08:00] [IG] Batch 188 selesai 15/15 follow, $0,0302 (10 Paid, 5 On review); saldo $0,1079, dicairkan $5,61, tidak ada antrean penarikan, batch berikutnya boleh mulai 17:28 WIB"
    ]
   }
  ]
