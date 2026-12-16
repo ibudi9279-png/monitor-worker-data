@@ -1,5 +1,5 @@
 {
- "updated": "17 Des 2026, 01:37 WIB",
+ "updated": "17 Des 2026, 01:42 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -11,7 +11,7 @@
  "pendapatanManual": 0.03,
  "dicairkan": 5.72,
  "antreAmt": 0.12,
- "saldoGas": 0.1142,
+ "saldoGas": 0.1442,
  "penarikan": "#835367 $0,12 dalam pencairan",
  "penarikanList": [
   {
@@ -836,7 +836,8 @@
     "[23:57:00] [IG] Batch 195 selesai 15/15 follow, $0,0297 (0 Paid, 15 On review); saldo $0,0553, dicairkan $5,72, penarikan #835367 $0,12 dalam antrean, batch berikutnya boleh mulai 00:17 WIB",
     "[00:31:00] [IG] Batch 196 terhenti 3/15 follow, $0,0057 (0 Paid, 3 On review), 1 tugas In progress tertinggal; saldo $0,1142, dicairkan $5,72, penarikan #835367 $0,12 dalam antrean",
     "[00:40:00] [IG] Instagram browser gas dialihkan kembali ke @deskura.id dan terverifikasi aktif, tanpa logout",
-    "[01:03:00] [IG] Batch 196 selesai 15/15 follow, $0,0300 (0 Paid, 15 On review); saldo $0,1142, dicairkan $5,72, penarikan #835367 $0,12 dalam antrean, batch berikutnya boleh mulai 01:23 WIB"
+    "[01:03:00] [IG] Batch 196 selesai 15/15 follow, $0,0300 (0 Paid, 15 On review); saldo $0,1142, dicairkan $5,72, penarikan #835367 $0,12 dalam antrean, batch berikutnya boleh mulai 01:23 WIB",
+    "[01:36:00] [IG] Batch selesai 15/15 follow, $0,0300 (0 Paid, 15 On review); saldo $0,1442, dicairkan $5,72, penarikan #835367 $0,12 dalam antrean, batch berikutnya boleh mulai 01:56 WIB"
    ]
   }
  ]
