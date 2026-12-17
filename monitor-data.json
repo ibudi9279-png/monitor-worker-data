@@ -1,24 +1,24 @@
 {
- "updated": "18 Des 2026, 05:36 WIB",
+ "updated": "18 Des 2026, 05:42 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
  "pause": 0,
  "tugasApi": 53,
- "tugasManual": 16,
- "pendapatanTotal": 0.0317,
+ "tugasManual": 15,
+ "pendapatanTotal": 0.0288,
  "pendapatanApi": 0,
- "pendapatanManual": 0.0317,
- "dicairkan": 6.87,
- "antreAmt": 0.12,
- "saldoGas": 0.1006,
- "penarikan": "#895378 $0,12 antre (on hold sampai 04:56 WIB 18 Des 2026)",
+ "pendapatanManual": 0.0288,
+ "dicairkan": 6.99,
+ "antreAmt": 0,
+ "saldoGas": 0.1618,
+ "penarikan": "#895378 $0,12 sudah Paid (18 Des 2026); tidak ada penarikan antre",
  "penarikanList": [
   {
    "no": "#895378",
    "amt": 0.12,
-   "status": "ANTRE",
-   "note": "on hold sampai 04:56 WIB 18 Des 2026"
+   "status": "SUKSES",
+   "note": "sudah dibayar, tercatat 18 Des 2026"
   },
   {
    "no": "#889240",
@@ -1321,8 +1321,8 @@
    "name": "@deskura.id",
    "kind": "IG:FLW MANUAL",
    "status": "JALAN",
-   "earn": 0.0317,
-   "ok": 16,
+   "earn": 0.0288,
+   "ok": 15,
    "log": [
     "[22:33:00] [IG] Batch 161 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,017, batch berikutnya boleh mulai 22:53 WIB",
     "[23:03:00] [IG] Batch 162 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,0227, batch berikutnya boleh mulai 23:23 WIB",
@@ -1397,7 +1397,8 @@
     "[02:17:00] [IG] Batch 229 selesai 15/15 follow - $0,0322; saldo $0,139, penarikan #889240 $0,12 sudah dibayar",
     "[03:13:00] [IG] Batch 230 selesai 15/15 follow - $0,0298; saldo $0,1809",
     "[04:05:00] [IG] Batch 231 selesai 15/15 follow - $0,0290; saldo $0,1857",
-    "[04:49:00] [IG] Batch 232 selesai 16 tugas On review - $0,0317; saldo $0,1006, penarikan #895378 $0,12 antre"
+    "[04:49:00] [IG] Batch 232 selesai 16 tugas On review - $0,0317; saldo $0,1006, penarikan #895378 $0,12 antre",
+    "[05:30:00] [IG] Batch 233 selesai 15/15 follow - $0,0288 (12 Paid/2 On review/1 Rejected); saldo $0,1618, penarikan #895378 $0,12 sudah Paid"
    ]
   }
  ]
