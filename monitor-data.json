@@ -1,5 +1,5 @@
 {
- "updated": "19 Des 2026, 05:31 WIB",
+ "updated": "19 Des 2026, 05:38 WIB",
  "kurs": 16800,
  "aktif": 12,
  "totalAkun": 13,
@@ -12,13 +12,13 @@
  "dicairkan": 7.69,
  "antreAmt": 0.11,
  "saldoGas": 0.1838,
- "penarikan": "#950486 $0,11 On hold sampai 04:38 WIB 19 Des 2026 (in payout); total dicairkan $7,69 dari 38 penarikan",
+ "penarikan": "#950486 $0,11 In the queue (in payout); total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
   {
    "no": "#950486",
    "amt": 0.11,
    "status": "ANTRE",
-   "note": "On hold sampai 04:38 WIB 19 Des 2026, USDT BEP20"
+   "note": "In the queue, USDT BEP20"
   },
   {
    "no": "#942064",
