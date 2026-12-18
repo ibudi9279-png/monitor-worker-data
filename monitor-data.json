@@ -1,5 +1,5 @@
 {
- "updated": "19 Des 2026, 04:57 WIB",
+ "updated": "19 Des 2026, 04:58 WIB",
  "kurs": 16800,
  "aktif": 12,
  "totalAkun": 13,
@@ -1674,7 +1674,6 @@
     "[03:37:00] [IG] Batch selesai 15/15 follow, $0,0294; penarikan #835367 $0,12 sudah cair, penarikan baru #842143 $0,19 dibuat; saldo $0,0571, dicairkan $5,84, batch berikutnya boleh mulai 03:57 WIB",
     "[04:03:00] [IG] Batch 171 selesai 15/15 follow, $0,0302 (1 Paid, 14 On review); penarikan #793645 $0,14 sudah cair, saldo $0,083, batch berikutnya boleh mulai 04:23 WIB",
     "[04:05:00] [IG] Batch 231 selesai 15/15 follow - $0,0290; saldo $0,1857",
-    "[04:11:00] [IG] Batch selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); saldo $0,0571, dicairkan $5,84, penarikan #842143 $0,19 dalam antrean, batch berikutnya boleh mulai 04:31 WIB",
     "[04:39:00] [IG] Batch 172 selesai 15/15 follow, $0,0305 (0 Paid, 15 On review); #793645 $0,14 sudah cair, tidak ada antrean, saldo $0,083, batch berikutnya boleh mulai 04:59 WIB",
     "[04:43:00] [IG] Batch selesai 15/15 follow, $0,0296 (0 Paid, 15 On review); saldo $0,1128, dicairkan $6,03, penarikan #842143 $0,19 sudah cair, tidak ada antrean, batch berikutnya boleh mulai 05:03 WIB",
     "[04:49:00] [IG] Batch 232 selesai 16 tugas On review - $0,0317; saldo $0,1006, penarikan #895378 $0,12 antre",
@@ -1731,9 +1730,9 @@
     "[00:33:00] [IG] Batch 254 selesai 15/15 follow, $0,0295; saldo $0,1737, dicairkan $7,57, penarikan #942064 $0,12 On hold sampai 00:39 WIB in payout, batch berikutnya boleh mulai ≥00:53 WIB 19 Des",
     "[02:24:00] [IG] Batch 255 selesai 15/15 follow, $0,0306; saldo $0,2093, dicairkan $7,69, penarikan #942064 $0,12 sudah Paid, tidak ada antrean, batch berikutnya boleh mulai ≥02:44 WIB 19 Des",
     "[03:03:00] [IG] Batch 256 selesai 15/15 follow, $0,0332; saldo $0,2093, dicairkan $7,69, penarikan #942064 $0,12 sudah Paid, tidak ada antrean, batch berikutnya boleh mulai ≥03:23 WIB 19 Des",
-    "[03:43:00] [IG] Batch 257 selesai 15/15 follow, $0,0302",
-    "[04:11:00] [IG] Batch 258 terhenti 1/15 follow, akun Instagram suspended",
-    "[04:31:00] [IG] Cek ulang: @deskura.id masih suspended, menunggu Request review Indra; batch jangan mulai sampai akun pulih"
+    "[04:31:00] [IG] Cek ulang: @deskura.id masih suspended, menunggu Request review Indra; batch jangan mulai sampai akun pulih",
+    "[Batch 257] [IG] Batch 257 selesai 15/15 follow, $0,0302",
+    "[Batch 258] [IG] Batch 258 terhenti 1/15 follow, akun Instagram suspended"
    ]
   }
  ]
