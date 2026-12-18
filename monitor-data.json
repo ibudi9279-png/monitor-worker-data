@@ -1,24 +1,24 @@
 {
- "updated": "18 Des 2026, 09:27 WIB",
+ "updated": "18 Des 2026, 09:32 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
  "pause": 0,
  "tugasApi": 53,
  "tugasManual": 15,
- "pendapatanTotal": 0.0293,
+ "pendapatanTotal": 0.029,
  "pendapatanApi": 0,
- "pendapatanManual": 0.0293,
+ "pendapatanManual": 0.029,
  "dicairkan": 7.09,
  "antreAmt": 0.14,
- "saldoGas": 0.0884,
- "penarikan": "#901667 $0,14 antre/on hold sampai 09:01 WIB 18 Des 2026",
+ "saldoGas": 0.0898,
+ "penarikan": "#901667 $0,14 antre 18 Des 2026",
  "penarikanList": [
   {
    "no": "#901667",
    "amt": 0.14,
    "status": "ANTRE",
-   "note": "on hold sampai 09:01 WIB 18 Des 2026"
+   "note": "antre, tercatat 18 Des 2026"
   },
   {
    "no": "#898113",
@@ -1380,7 +1380,7 @@
    "name": "@deskura.id",
    "kind": "IG:FLW MANUAL",
    "status": "JALAN",
-   "earn": 0.0293,
+   "earn": 0.029,
    "ok": 15,
    "log": [
     "[22:33:00] [IG] Batch 161 selesai 15/15 follow, $0,0303 (0 Paid, 15 On review); #781656 $0,28 cair, tidak ada antrean, saldo $0,017, batch berikutnya boleh mulai 22:53 WIB",
@@ -1462,7 +1462,8 @@
     "[06:49:00] [IG] Batch 235 selesai 15/15 follow - $0,0307 (3 Paid/12 On review); saldo $0,1108, penarikan #898113 $0,10 antre",
     "[07:24:00] [IG] Batch 236 selesai 15/15 follow - $0,0286 (0 Paid/15 On review); saldo $0,1108, penarikan #898113 $0,10 sudah Paid",
     "[08:24:00] [IG] Batch 237 dan 238 selesai 15/15 follow; saldo $0,1674, dapat ditarik $0,08",
-    "[08:56:00] [IG] Batch 239 selesai 15/15 follow - $0,0293 (0 Paid/15 On review); saldo $0,0884, penarikan #901667 $0,14 antre/on hold sampai 09:01 WIB, batch berikutnya boleh mulai 09:16 WIB"
+    "[08:56:00] [IG] Batch 239 selesai 15/15 follow - $0,0293 (0 Paid/15 On review); saldo $0,0884, penarikan #901667 $0,14 antre/on hold sampai 09:01 WIB, batch berikutnya boleh mulai 09:16 WIB",
+    "[09:28:00] [IG] Batch 240 selesai 15/15 follow - $0,029 (0 Paid/15 On review); saldo $0,0898, penarikan #901667 $0,14 masih antre, batch berikutnya boleh mulai 09:48 WIB"
    ]
   }
  ]
