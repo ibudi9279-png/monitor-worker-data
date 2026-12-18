@@ -1,10 +1,10 @@
 {
- "updated": "19 Des 2026, 01:47 WIB",
+ "updated": "19 Des 2026, 01:53 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
  "pause": 0,
- "tugasApi": 73,
+ "tugasApi": 77,
  "tugasManual": 15,
  "pendapatanTotal": 0.0295,
  "pendapatanApi": 0,
@@ -366,7 +366,9 @@
     "[23:02:00] [IG] Profil target tidak tersedia ronde 23:02 WIB, follow gagal dilaporkan",
     "[23:42:00] [IG] Profil target tidak tersedia ronde 23:42 WIB, follow gagal dilaporkan",
     "[00:22:00] [IG] Profil target tidak tersedia ronde 00:22 WIB, 0 follow dilaporkan",
-    "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144"
+    "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144",
+    "[01:22:00] [IG] Profil target tidak tersedia ronde 01:22 WIB, 0 follow dilaporkan",
+    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016"
    ]
   },
   {
@@ -1292,7 +1294,9 @@
     "[23:02:00] [IG] Profil target tidak tersedia ronde 23:02 WIB, follow gagal dilaporkan",
     "[23:42:00] [IG] Profil target tidak tersedia ronde 23:42 WIB, follow gagal dilaporkan",
     "[00:22:00] [IG] Profil target tidak tersedia ronde 00:22 WIB, 0 follow dilaporkan",
-    "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144"
+    "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144",
+    "[01:22:00] [IG] Profil target tidak tersedia ronde 01:22 WIB, 0 follow dilaporkan",
+    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016"
    ]
   },
   {
@@ -1441,7 +1445,9 @@
     "[23:02:00] [IG] Profil target tidak tersedia ronde 23:02 WIB, follow gagal dilaporkan",
     "[23:42:00] [IG] Profil target tidak tersedia ronde 23:42 WIB, follow gagal dilaporkan",
     "[00:22:00] [IG] Profil target tidak tersedia ronde 00:22 WIB, 0 follow dilaporkan",
-    "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144"
+    "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144",
+    "[01:22:00] [IG] Profil target tidak tersedia ronde 01:22 WIB, 0 follow dilaporkan",
+    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016"
    ]
   },
   {
@@ -1590,7 +1596,9 @@
     "[23:02:00] [IG] Profil target tidak tersedia ronde 23:02 WIB, follow gagal dilaporkan",
     "[23:42:00] [IG] Profil target tidak tersedia ronde 23:42 WIB, follow gagal dilaporkan",
     "[00:22:00] [IG] Profil target tidak tersedia ronde 00:22 WIB, 0 follow dilaporkan",
-    "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144"
+    "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144",
+    "[01:22:00] [IG] Profil target tidak tersedia ronde 01:22 WIB, 0 follow dilaporkan",
+    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016"
    ]
   },
   {
