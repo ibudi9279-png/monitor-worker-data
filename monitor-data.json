@@ -1,24 +1,24 @@
 {
- "updated": "19 Des 2026, 02:42 WIB",
+ "updated": "19 Des 2026, 02:48 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
  "pause": 0,
- "tugasApi": 77,
+ "tugasApi": 81,
  "tugasManual": 15,
- "pendapatanTotal": 0.0295,
+ "pendapatanTotal": 0.0306,
  "pendapatanApi": 0,
- "pendapatanManual": 0.0295,
- "dicairkan": 7.57,
- "antreAmt": 0.12,
- "saldoGas": 0.1737,
- "penarikan": "Penarikan #942064 $0,12 On hold sampai 00:39 WIB 19 Des 2026, in payout",
+ "pendapatanManual": 0.0306,
+ "dicairkan": 7.69,
+ "antreAmt": 0,
+ "saldoGas": 0.2093,
+ "penarikan": "Tidak ada antrean; terakhir #942064 $0,12 sudah Paid",
  "penarikanList": [
   {
    "no": "#942064",
    "amt": 0.12,
-   "status": "ANTRE",
-   "note": "On hold sampai 00:39 WIB 19 Des 2026, in payout"
+   "status": "SUKSES",
+   "note": "sudah Paid, tercatat 19 Des 2026"
   },
   {
    "no": "#933843",
@@ -368,7 +368,9 @@
     "[00:22:00] [IG] Profil target tidak tersedia ronde 00:22 WIB, 0 follow dilaporkan",
     "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144",
     "[01:22:00] [IG] Profil target tidak tersedia ronde 01:22 WIB, 0 follow dilaporkan",
-    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016"
+    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016",
+    "[02:02:00] [IG] Profil target tidak tersedia ronde 02:02 WIB, 0 follow dilaporkan",
+    "[02:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 02:42 WIB - $0,0012"
    ]
   },
   {
@@ -1296,7 +1298,9 @@
     "[00:22:00] [IG] Profil target tidak tersedia ronde 00:22 WIB, 0 follow dilaporkan",
     "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144",
     "[01:22:00] [IG] Profil target tidak tersedia ronde 01:22 WIB, 0 follow dilaporkan",
-    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016"
+    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016",
+    "[02:02:00] [IG] Profil target tidak tersedia ronde 02:02 WIB, 0 follow dilaporkan",
+    "[02:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 02:42 WIB - $0,0012"
    ]
   },
   {
@@ -1447,7 +1451,9 @@
     "[00:22:00] [IG] Profil target tidak tersedia ronde 00:22 WIB, 0 follow dilaporkan",
     "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144",
     "[01:22:00] [IG] Profil target tidak tersedia ronde 01:22 WIB, 0 follow dilaporkan",
-    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016"
+    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016",
+    "[02:02:00] [IG] Profil target tidak tersedia ronde 02:02 WIB, 0 follow dilaporkan",
+    "[02:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 02:42 WIB - $0,0012"
    ]
   },
   {
@@ -1598,14 +1604,16 @@
     "[00:22:00] [IG] Profil target tidak tersedia ronde 00:22 WIB, 0 follow dilaporkan",
     "[00:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 00:42 WIB - $0,00144",
     "[01:22:00] [IG] Profil target tidak tersedia ronde 01:22 WIB, 0 follow dilaporkan",
-    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016"
+    "[01:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 01:42 WIB - $0,0016",
+    "[02:02:00] [IG] Profil target tidak tersedia ronde 02:02 WIB, 0 follow dilaporkan",
+    "[02:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 02:42 WIB - $0,0012"
    ]
   },
   {
    "name": "@deskura.id",
    "kind": "IG:FLW MANUAL",
    "status": "JALAN",
-   "earn": 0.0295,
+   "earn": 0.0306,
    "ok": 15,
    "log": [
     "[Batch 203] [IG] Batch 203 selesai 15/15 follow, $0,0298; saldo $0,1147, dicairkan $6,03, penarikan #842143 $0,19 sudah cair, tidak ada antrean",
@@ -1702,7 +1710,8 @@
     "[22:12:00] [IG] Batch 251 selesai 15/15 follow, $0,0292 (0 Paid, 15 On review); saldo $0,1539, dicairkan $7,44, penarikan #933843 $0,13 antre payout, batch berikutnya boleh mulai 22:32 WIB",
     "[Batch 252] [IG] Batch 252 selesai 15/15 follow, $0,0296",
     "[23:45:00] [IG] Batch 253 selesai 15/15 follow, $0,0294; saldo $0,2191, dicairkan $7,57, penarikan #933843 $0,13 sudah Paid, tidak ada antrean, batch berikutnya boleh mulai ≥00:05 WIB 19 Des",
-    "[00:33:00] [IG] Batch 254 selesai 15/15 follow, $0,0295; saldo $0,1737, dicairkan $7,57, penarikan #942064 $0,12 On hold sampai 00:39 WIB in payout, batch berikutnya boleh mulai ≥00:53 WIB 19 Des"
+    "[00:33:00] [IG] Batch 254 selesai 15/15 follow, $0,0295; saldo $0,1737, dicairkan $7,57, penarikan #942064 $0,12 On hold sampai 00:39 WIB in payout, batch berikutnya boleh mulai ≥00:53 WIB 19 Des",
+    "[02:24:00] [IG] Batch 255 selesai 15/15 follow, $0,0306; saldo $0,2093, dicairkan $7,69, penarikan #942064 $0,12 sudah Paid, tidak ada antrean, batch berikutnya boleh mulai ≥02:44 WIB 19 Des"
    ]
   }
  ]
