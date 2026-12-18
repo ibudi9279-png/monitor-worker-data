@@ -1,5 +1,5 @@
 {
- "updated": "18 Des 2026, 22:52 WIB",
+ "updated": "18 Des 2026, 22:57 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -12,7 +12,7 @@
  "dicairkan": 7.44,
  "antreAmt": 0.13,
  "saldoGas": 0.1539,
- "penarikan": "#933843 $0,13 On hold sampai 21:45 WIB",
+ "penarikan": "#933843 $0,13 antre payout",
  "penarikanList": [
   {
    "no": "#933843",
