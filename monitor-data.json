@@ -1,5 +1,5 @@
 {
- "updated": "19 Des 2026, 06:11 WIB",
+ "updated": "19 Des 2026, 06:17 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -378,7 +378,8 @@
     "[02:02:00] [IG] Profil target tidak tersedia ronde 02:02 WIB, 0 follow dilaporkan",
     "[02:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 02:42 WIB - $0,0012",
     "[03:02:00] [IG] Profil target tidak tersedia ronde 03:02 WIB, 0 follow dilaporkan",
-    "[05:42:00] [IG] Tugas follow diterbitkan - $0,0016, on_check (dasbor 05:48 WIB)"
+    "[05:42:00] [IG] Tugas follow diterbitkan - $0,0016, on_check (dasbor 05:48 WIB)",
+    "[06:02:00] [IG] Tugas follow berhasil, dilaporkan on_check ronde 06:02 WIB - $0,0012"
    ]
   },
   {
@@ -1318,7 +1319,8 @@
     "[02:02:00] [IG] Profil target tidak tersedia ronde 02:02 WIB, 0 follow dilaporkan",
     "[02:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 02:42 WIB - $0,0012",
     "[03:02:00] [IG] Profil target tidak tersedia ronde 03:02 WIB, 0 follow dilaporkan",
-    "[05:42:00] [IG] Tugas follow diterbitkan - $0,0016, on_check (dasbor 05:48 WIB)"
+    "[05:42:00] [IG] Tugas follow diterbitkan - $0,0016, on_check (dasbor 05:48 WIB)",
+    "[06:02:00] [IG] Tugas follow berhasil, dilaporkan on_check ronde 06:02 WIB - $0,0012"
    ]
   },
   {
@@ -1473,7 +1475,8 @@
     "[02:02:00] [IG] Profil target tidak tersedia ronde 02:02 WIB, 0 follow dilaporkan",
     "[02:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 02:42 WIB - $0,0012",
     "[03:02:00] [IG] Profil target tidak tersedia ronde 03:02 WIB, 0 follow dilaporkan",
-    "[05:42:00] [IG] Tugas follow diterbitkan - $0,0016, on_check (dasbor 05:48 WIB)"
+    "[05:42:00] [IG] Tugas follow diterbitkan - $0,0016, on_check (dasbor 05:48 WIB)",
+    "[06:02:00] [IG] Tugas follow berhasil, dilaporkan on_check ronde 06:02 WIB - $0,0012"
    ]
   },
   {
@@ -1628,7 +1631,8 @@
     "[02:02:00] [IG] Profil target tidak tersedia ronde 02:02 WIB, 0 follow dilaporkan",
     "[02:42:00] [IG] Follow berhasil, dilaporkan on_check ronde 02:42 WIB - $0,0012",
     "[03:02:00] [IG] Profil target tidak tersedia ronde 03:02 WIB, 0 follow dilaporkan",
-    "[05:42:00] [IG] Tugas follow diterbitkan - $0,0016, on_check (dasbor 05:48 WIB)"
+    "[05:42:00] [IG] Tugas follow diterbitkan - $0,0016, on_check (dasbor 05:48 WIB)",
+    "[06:02:00] [IG] Tugas follow berhasil, dilaporkan on_check ronde 06:02 WIB - $0,0012"
    ]
   },
   {
