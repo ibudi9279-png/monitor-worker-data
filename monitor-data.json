@@ -1,19 +1,25 @@
 {
- "updated": "19 Des 2026, 04:51 WIB",
+ "updated": "19 Des 2026, 04:57 WIB",
  "kurs": 16800,
- "aktif": 13,
+ "aktif": 12,
  "totalAkun": 13,
- "pause": 0,
+ "pause": 1,
  "tugasApi": 81,
- "tugasManual": 15,
- "pendapatanTotal": 0.0332,
+ "tugasManual": 1,
+ "pendapatanTotal": 0.002,
  "pendapatanApi": 0,
- "pendapatanManual": 0.0332,
+ "pendapatanManual": 0.002,
  "dicairkan": 7.69,
- "antreAmt": 0,
- "saldoGas": 0.2093,
- "penarikan": "Tidak ada antrean; terakhir #942064 $0,12 sudah Paid",
+ "antreAmt": 0.11,
+ "saldoGas": 0.1838,
+ "penarikan": "#950486 $0,11 On hold sampai 04:38 WIB 19 Des 2026 (in payout); total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
+  {
+   "no": "#950486",
+   "amt": 0.11,
+   "status": "ANTRE",
+   "note": "On hold sampai 04:38 WIB 19 Des 2026, USDT BEP20"
+  },
   {
    "no": "#942064",
    "amt": 0.12,
@@ -1624,9 +1630,9 @@
   {
    "name": "@deskura.id",
    "kind": "IG:FLW MANUAL",
-   "status": "JALAN",
-   "earn": 0.0332,
-   "ok": 15,
+   "status": "PAUSE",
+   "earn": 0.002,
+   "ok": 1,
    "log": [
     "[Batch 203] [IG] Batch 203 selesai 15/15 follow, $0,0298; saldo $0,1147, dicairkan $6,03, penarikan #842143 $0,19 sudah cair, tidak ada antrean",
     "[Batch 204] [IG] Batch 204 selesai 15/15 follow, $0,0297; saldo $0,0622, dicairkan $6,03, penarikan #844922 $0,11 dibuat dan antre",
@@ -1724,7 +1730,10 @@
     "[23:45:00] [IG] Batch 253 selesai 15/15 follow, $0,0294; saldo $0,2191, dicairkan $7,57, penarikan #933843 $0,13 sudah Paid, tidak ada antrean, batch berikutnya boleh mulai ≥00:05 WIB 19 Des",
     "[00:33:00] [IG] Batch 254 selesai 15/15 follow, $0,0295; saldo $0,1737, dicairkan $7,57, penarikan #942064 $0,12 On hold sampai 00:39 WIB in payout, batch berikutnya boleh mulai ≥00:53 WIB 19 Des",
     "[02:24:00] [IG] Batch 255 selesai 15/15 follow, $0,0306; saldo $0,2093, dicairkan $7,69, penarikan #942064 $0,12 sudah Paid, tidak ada antrean, batch berikutnya boleh mulai ≥02:44 WIB 19 Des",
-    "[03:03:00] [IG] Batch 256 selesai 15/15 follow, $0,0332; saldo $0,2093, dicairkan $7,69, penarikan #942064 $0,12 sudah Paid, tidak ada antrean, batch berikutnya boleh mulai ≥03:23 WIB 19 Des"
+    "[03:03:00] [IG] Batch 256 selesai 15/15 follow, $0,0332; saldo $0,2093, dicairkan $7,69, penarikan #942064 $0,12 sudah Paid, tidak ada antrean, batch berikutnya boleh mulai ≥03:23 WIB 19 Des",
+    "[03:43:00] [IG] Batch 257 selesai 15/15 follow, $0,0302",
+    "[04:11:00] [IG] Batch 258 terhenti 1/15 follow, akun Instagram suspended",
+    "[04:31:00] [IG] Cek ulang: @deskura.id masih suspended, menunggu Request review Indra; batch jangan mulai sampai akun pulih"
    ]
   }
  ]
