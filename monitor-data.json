@@ -1,5 +1,5 @@
 {
- "updated": "18 Des 2026, 21:47 WIB",
+ "updated": "18 Des 2026, 21:53 WIB",
  "kurs": 16800,
  "aktif": 13,
  "totalAkun": 13,
@@ -352,7 +352,8 @@
     "[23:22:00] [IG] Gagal ronde 23:22 WIB: profil target tidak tersedia, tidak ada follow dilaporkan",
     "[23:22:00] [IG] Penugasan ronde 23:22 WIB gagal: profil target tidak tersedia, 0 follow dilaporkan",
     "[23:42:00] [IG] Gagal ronde 23:42 WIB: profil target tidak tersedia, tidak ada follow dilaporkan",
-    "[20:22:00] [IG] Tugas follow ronde 20:22 WIB berhasil, dilaporkan on_check - $0,0012"
+    "[20:22:00] [IG] Tugas follow ronde 20:22 WIB berhasil, dilaporkan on_check - $0,0012",
+    "[21:42:00] [IG] Profil target tidak tersedia ronde 21:42 WIB, 0 follow dilaporkan"
    ]
   },
   {
@@ -444,7 +445,8 @@
     "[23:22:00] [IG] Tidak diberi tugas ronde 23:22 WIB, skip",
     "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
     "[23:42:00] [IG] Tidak diberi tugas ronde 23:42 WIB, skip",
-    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip",
+    "[21:42:00] [IG] Slot kosong ronde 21:42 WIB, skip"
    ]
   },
   {
@@ -535,7 +537,8 @@
     "[23:22:00] [IG] Tidak diberi tugas ronde 23:22 WIB, skip",
     "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
     "[23:42:00] [IG] Tidak diberi tugas ronde 23:42 WIB, skip",
-    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip",
+    "[21:42:00] [IG] Slot kosong ronde 21:42 WIB, skip"
    ]
   },
   {
@@ -625,7 +628,8 @@
     "[23:22:00] [IG] Tidak diberi tugas ronde 23:22 WIB, skip",
     "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
     "[23:42:00] [IG] Tidak diberi tugas ronde 23:42 WIB, skip",
-    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip",
+    "[21:42:00] [IG] Slot kosong ronde 21:42 WIB, skip"
    ]
   },
   {
@@ -715,7 +719,8 @@
     "[23:22:00] [IG] Tidak diberi tugas ronde 23:22 WIB, skip",
     "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
     "[23:42:00] [IG] Tidak diberi tugas ronde 23:42 WIB, skip",
-    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip",
+    "[21:42:00] [IG] Slot kosong ronde 21:42 WIB, skip"
    ]
   },
   {
@@ -805,7 +810,8 @@
     "[23:22:00] [IG] Tidak diberi tugas ronde 23:22 WIB, skip",
     "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
     "[23:42:00] [IG] Tidak diberi tugas ronde 23:42 WIB, skip",
-    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip",
+    "[21:42:00] [IG] Slot kosong ronde 21:42 WIB, skip"
    ]
   },
   {
@@ -897,7 +903,8 @@
     "[23:22:00] [IG] Tidak diberi tugas ronde 23:22 WIB, skip",
     "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
     "[23:42:00] [IG] Tidak diberi tugas ronde 23:42 WIB, skip",
-    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip",
+    "[21:42:00] [IG] Slot kosong ronde 21:42 WIB, skip"
    ]
   },
   {
@@ -987,7 +994,8 @@
     "[23:22:00] [IG] Tidak diberi tugas ronde 23:22 WIB, skip",
     "[23:22:00] [IG] Slot kosong ronde 23:22 WIB, skip",
     "[23:42:00] [IG] Tidak diberi tugas ronde 23:42 WIB, skip",
-    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip"
+    "[20:22:00] [IG] Slot kosong ronde 20:22 WIB, skip",
+    "[21:42:00] [IG] Slot kosong ronde 21:42 WIB, skip"
    ]
   },
   {
@@ -1112,7 +1120,8 @@
     "[23:22:00] [IG] Dilewati pengawal challenge ronde 23:22 WIB",
     "[23:22:00] [IG] Dilewati pengawal challenge ronde 23:22 WIB, profil tidak dibuka",
     "[23:22:00] [IG] Dilewati pengawal challenge ronde 23:22 WIB",
-    "[23:42:00] [IG] Dilewati pengawal challenge ronde 23:42 WIB, profil tidak dibuka"
+    "[23:42:00] [IG] Dilewati pengawal challenge ronde 23:42 WIB, profil tidak dibuka",
+    "[21:42:00] [IG] Dilewati pengawal challenge ronde 21:42 WIB, profil tidak dibuka"
    ]
   },
   {
@@ -1254,7 +1263,8 @@
     "[23:22:00] [IG] Gagal ronde 23:22 WIB: profil target tidak tersedia, tidak ada follow dilaporkan",
     "[23:22:00] [IG] Penugasan ronde 23:22 WIB gagal: profil target tidak tersedia, 0 follow dilaporkan",
     "[23:42:00] [IG] Gagal ronde 23:42 WIB: profil target tidak tersedia, tidak ada follow dilaporkan",
-    "[20:22:00] [IG] Tugas follow ronde 20:22 WIB berhasil, dilaporkan on_check - $0,0012"
+    "[20:22:00] [IG] Tugas follow ronde 20:22 WIB berhasil, dilaporkan on_check - $0,0012",
+    "[21:42:00] [IG] Profil target tidak tersedia ronde 21:42 WIB, 0 follow dilaporkan"
    ]
   },
   {
@@ -1395,7 +1405,8 @@
     "[23:22:00] [IG] Gagal ronde 23:22 WIB: profil target tidak tersedia, tidak ada follow dilaporkan",
     "[23:22:00] [IG] Penugasan ronde 23:22 WIB gagal: profil target tidak tersedia, 0 follow dilaporkan",
     "[23:42:00] [IG] Gagal ronde 23:42 WIB: profil target tidak tersedia, tidak ada follow dilaporkan",
-    "[20:22:00] [IG] Tugas follow ronde 20:22 WIB berhasil, dilaporkan on_check - $0,0012"
+    "[20:22:00] [IG] Tugas follow ronde 20:22 WIB berhasil, dilaporkan on_check - $0,0012",
+    "[21:42:00] [IG] Profil target tidak tersedia ronde 21:42 WIB, 0 follow dilaporkan"
    ]
   },
   {
@@ -1536,7 +1547,8 @@
     "[23:22:00] [IG] Gagal ronde 23:22 WIB: profil target tidak tersedia, tidak ada follow dilaporkan",
     "[23:22:00] [IG] Penugasan ronde 23:22 WIB gagal: profil target tidak tersedia, 0 follow dilaporkan",
     "[23:42:00] [IG] Gagal ronde 23:42 WIB: profil target tidak tersedia, tidak ada follow dilaporkan",
-    "[20:22:00] [IG] Tugas follow ronde 20:22 WIB berhasil, dilaporkan on_check - $0,0012"
+    "[20:22:00] [IG] Tugas follow ronde 20:22 WIB berhasil, dilaporkan on_check - $0,0012",
+    "[21:42:00] [IG] Profil target tidak tersedia ronde 21:42 WIB, 0 follow dilaporkan"
    ]
   },
   {
