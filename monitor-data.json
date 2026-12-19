@@ -1,5 +1,5 @@
 {
- "updated": "20 Des 2026, 04:47 WIB",
+ "updated": "20 Des 2026, 04:52 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -10,15 +10,15 @@
  "pendapatanApi": 0,
  "pendapatanManual": 0.002,
  "dicairkan": 7.69,
- "antreAmt": 0.11,
- "saldoGas": 0.3828,
- "penarikan": "#950486 $0,11 In the queue (in payout, USDT BEP20); total dicairkan $7,69 dari 38 penarikan",
+ "antreAmt": 0,
+ "saldoGas": 0.518,
+ "penarikan": "#950486 $0,11 ditolak/dikembalikan 20 Des, tidak antre; payout ditolak sampai Instagram @deskura.id pulih; total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
   {
    "no": "#950486",
    "amt": 0.11,
-   "status": "ANTRE",
-   "note": "In the queue, USDT BEP20"
+   "status": "DITOLAK",
+   "note": "ditolak/dikembalikan 20 Des, tidak antre"
   },
   {
    "no": "#942064",
@@ -237,7 +237,9 @@
     "[01:02:00] [IG] Follow berhasil dilaporkan on_check",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Follow berhasil dilaporkan on_check",
-    "[03:22:00] [IG] Tugas follow diterbitkan - on_check"
+    "[03:22:00] [IG] Tugas follow diterbitkan - on_check",
+    "[04:02:00] [IG] Tugas follow diterbitkan - on_check",
+    "[04:44:00] [IG] Tugas follow diterbitkan - on_check"
    ]
   },
   {
@@ -250,7 +252,8 @@
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[04:44:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -263,7 +266,8 @@
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[04:44:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -276,7 +280,8 @@
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[04:44:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -289,7 +294,8 @@
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[04:44:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -302,7 +308,8 @@
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[04:44:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -315,7 +322,8 @@
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[04:44:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -328,7 +336,8 @@
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[04:44:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -342,7 +351,9 @@
     "[01:02:00] [IG] Dilewati pengawal challenge, skip",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Dilewati pengawal challenge, skip",
-    "[03:22:00] [IG] Dilewati pengawal challenge, skip"
+    "[03:22:00] [IG] Dilewati pengawal challenge, skip",
+    "[04:02:00] [IG] Dilewati pengawal challenge, skip",
+    "[04:44:00] [IG] Dilewati pengawal challenge, skip"
    ]
   },
   {
@@ -356,7 +367,9 @@
     "[01:02:00] [IG] Follow berhasil dilaporkan on_check",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Follow berhasil dilaporkan on_check",
-    "[03:22:00] [IG] Tugas follow diterbitkan - on_check"
+    "[03:22:00] [IG] Tugas follow diterbitkan - on_check",
+    "[04:02:00] [IG] Tugas follow diterbitkan - on_check",
+    "[04:44:00] [IG] Tugas follow diterbitkan - on_check"
    ]
   },
   {
@@ -370,7 +383,9 @@
     "[01:02:00] [IG] Follow berhasil dilaporkan on_check",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Follow berhasil dilaporkan on_check",
-    "[03:22:00] [IG] Tugas follow diterbitkan - on_check"
+    "[03:22:00] [IG] Tugas follow diterbitkan - on_check",
+    "[04:02:00] [IG] Tugas follow diterbitkan - on_check",
+    "[04:44:00] [IG] Tugas follow diterbitkan - on_check"
    ]
   },
   {
@@ -384,7 +399,9 @@
     "[01:02:00] [IG] Follow berhasil dilaporkan on_check",
     "[01:49:00] [IG] Terkonfirmasi (confirmed)",
     "[02:42:00] [IG] Follow berhasil dilaporkan on_check",
-    "[03:22:00] [IG] Tugas follow diterbitkan - on_check"
+    "[03:22:00] [IG] Tugas follow diterbitkan - on_check",
+    "[04:02:00] [IG] Tugas follow diterbitkan - on_check",
+    "[04:44:00] [IG] Tugas follow diterbitkan - on_check"
    ]
   },
   {
@@ -394,14 +411,14 @@
    "earn": 0.002,
    "ok": 1,
    "log": [
-    "[21:46:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[22:01:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[22:31:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[22:45:00] [IG] Masih suspended, banding diajukan Indra, batch tidak dikerjakan",
     "[23:17:00] [IG] Masih suspended, banding sudah diajukan, batch tidak dikerjakan",
     "[01:47:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[02:47:00] [IG] Masih suspended, batch tidak dikerjakan",
-    "[03:32:00] [IG] Masih suspended, menunggu tinjauan banding"
+    "[03:32:00] [IG] Masih suspended, menunggu tinjauan banding",
+    "[04:47:00] [IG] Masih suspended, menunggu tinjauan banding"
    ]
   }
  ]
