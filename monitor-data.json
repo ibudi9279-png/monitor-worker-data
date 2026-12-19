@@ -1,5 +1,5 @@
 {
- "updated": "20 Des 2026, 01:47 WIB",
+ "updated": "20 Des 2026, 01:52 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -11,7 +11,7 @@
  "pendapatanManual": 0.002,
  "dicairkan": 7.69,
  "antreAmt": 0.11,
- "saldoGas": 0.3524,
+ "saldoGas": 0.362,
  "penarikan": "#950486 $0,11 In the queue (in payout, USDT BEP20); total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
   {
