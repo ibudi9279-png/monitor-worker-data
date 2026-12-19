@@ -1,5 +1,5 @@
 {
- "updated": "19 Des 2026, 21:46 WIB",
+ "updated": "19 Des 2026, 21:51 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -387,7 +387,8 @@
     "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144",
     "[19:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[20:02:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
-    "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144"
+    "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
+    "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012"
    ]
   },
   {
@@ -1206,7 +1207,8 @@
     "[18:02:00] [IG] Tugas diterbitkan, dilewati pengawal challenge",
     "[19:42:00] [IG] Dilewati pengawal challenge",
     "[20:02:00] [IG] Dilewati pengawal challenge",
-    "[21:22:00] [IG] Dilewati pengawal challenge"
+    "[21:22:00] [IG] Dilewati pengawal challenge",
+    "[21:42:00] [IG] Dilewati pengawal challenge"
    ]
   },
   {
@@ -1371,7 +1373,8 @@
     "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144",
     "[19:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[20:02:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
-    "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144"
+    "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
+    "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012"
    ]
   },
   {
@@ -1535,7 +1538,8 @@
     "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144",
     "[19:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[20:02:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
-    "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144"
+    "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
+    "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012"
    ]
   },
   {
@@ -1699,7 +1703,8 @@
     "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144",
     "[19:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[20:02:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
-    "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144"
+    "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
+    "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012"
    ]
   },
   {
@@ -1817,7 +1822,8 @@
     "[20:31:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[20:46:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[21:01:00] [IG] Masih suspended, batch tidak dikerjakan",
-    "[21:17:00] [IG] Masih suspended, batch tidak dikerjakan"
+    "[21:17:00] [IG] Masih suspended, batch tidak dikerjakan",
+    "[21:46:00] [IG] Masih suspended, batch tidak dikerjakan"
    ]
   }
  ]
