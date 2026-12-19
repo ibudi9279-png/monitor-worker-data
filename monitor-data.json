@@ -1,5 +1,5 @@
 {
- "updated": "19 Des 2026, 22:41 WIB",
+ "updated": "19 Des 2026, 22:47 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -389,7 +389,8 @@
     "[20:02:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
     "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
-    "[22:02:00] [IG] Follow berhasil dilaporkan on_check"
+    "[22:02:00] [IG] Follow berhasil dilaporkan on_check",
+    "[22:42:00] [IG] Follow berhasil dilaporkan on_check"
    ]
   },
   {
@@ -1210,7 +1211,8 @@
     "[20:02:00] [IG] Dilewati pengawal challenge",
     "[21:22:00] [IG] Dilewati pengawal challenge",
     "[21:42:00] [IG] Dilewati pengawal challenge",
-    "[22:02:00] [IG] Dilewati pengawal challenge"
+    "[22:02:00] [IG] Dilewati pengawal challenge",
+    "[22:42:00] [IG] Dilewati pengawal challenge"
    ]
   },
   {
@@ -1377,7 +1379,8 @@
     "[20:02:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
     "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
-    "[22:02:00] [IG] Follow berhasil dilaporkan on_check"
+    "[22:02:00] [IG] Follow berhasil dilaporkan on_check",
+    "[22:42:00] [IG] Follow berhasil dilaporkan on_check"
    ]
   },
   {
@@ -1543,7 +1546,8 @@
     "[20:02:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
     "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
-    "[22:02:00] [IG] Follow berhasil dilaporkan on_check"
+    "[22:02:00] [IG] Follow berhasil dilaporkan on_check",
+    "[22:42:00] [IG] Follow berhasil dilaporkan on_check"
    ]
   },
   {
@@ -1709,7 +1713,8 @@
     "[20:02:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
     "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
-    "[22:02:00] [IG] Follow berhasil dilaporkan on_check"
+    "[22:02:00] [IG] Follow berhasil dilaporkan on_check",
+    "[22:42:00] [IG] Follow berhasil dilaporkan on_check"
    ]
   },
   {
@@ -1830,7 +1835,8 @@
     "[21:17:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[21:46:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[22:01:00] [IG] Masih suspended, batch tidak dikerjakan",
-    "[22:31:00] [IG] Masih suspended, batch tidak dikerjakan"
+    "[22:31:00] [IG] Masih suspended, batch tidak dikerjakan",
+    "[22:45:00] [IG] Masih suspended, banding diajukan Indra, batch tidak dikerjakan"
    ]
   }
  ]
