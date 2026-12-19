@@ -1,5 +1,5 @@
 {
- "updated": "19 Des 2026, 23:12 WIB",
+ "updated": "19 Des 2026, 23:17 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -390,7 +390,8 @@
     "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
     "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[22:02:00] [IG] Follow berhasil dilaporkan on_check",
-    "[22:42:00] [IG] Follow berhasil dilaporkan on_check"
+    "[22:42:00] [IG] Follow berhasil dilaporkan on_check",
+    "[23:02:00] [IG] Profil target tidak tersedia, follow tidak dihasilkan"
    ]
   },
   {
@@ -1212,7 +1213,8 @@
     "[21:22:00] [IG] Dilewati pengawal challenge",
     "[21:42:00] [IG] Dilewati pengawal challenge",
     "[22:02:00] [IG] Dilewati pengawal challenge",
-    "[22:42:00] [IG] Dilewati pengawal challenge"
+    "[22:42:00] [IG] Dilewati pengawal challenge",
+    "[23:02:00] [IG] Dilewati pengawal challenge"
    ]
   },
   {
@@ -1380,7 +1382,8 @@
     "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
     "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[22:02:00] [IG] Follow berhasil dilaporkan on_check",
-    "[22:42:00] [IG] Follow berhasil dilaporkan on_check"
+    "[22:42:00] [IG] Follow berhasil dilaporkan on_check",
+    "[23:02:00] [IG] Profil target tidak tersedia, follow tidak dihasilkan"
    ]
   },
   {
@@ -1547,7 +1550,8 @@
     "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
     "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[22:02:00] [IG] Follow berhasil dilaporkan on_check",
-    "[22:42:00] [IG] Follow berhasil dilaporkan on_check"
+    "[22:42:00] [IG] Follow berhasil dilaporkan on_check",
+    "[23:02:00] [IG] Profil target tidak tersedia, follow tidak dihasilkan"
    ]
   },
   {
@@ -1714,7 +1718,8 @@
     "[21:22:00] [IG] Follow berhasil dilaporkan on_check - $0,00144",
     "[21:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012",
     "[22:02:00] [IG] Follow berhasil dilaporkan on_check",
-    "[22:42:00] [IG] Follow berhasil dilaporkan on_check"
+    "[22:42:00] [IG] Follow berhasil dilaporkan on_check",
+    "[23:02:00] [IG] Profil target tidak tersedia, follow tidak dihasilkan"
    ]
   },
   {
