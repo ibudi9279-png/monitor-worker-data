@@ -1,5 +1,5 @@
 {
- "updated": "20 Des 2026, 02:47 WIB",
+ "updated": "20 Des 2026, 02:52 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -11,7 +11,7 @@
  "pendapatanManual": 0.002,
  "dicairkan": 7.69,
  "antreAmt": 0.11,
- "saldoGas": 0.362,
+ "saldoGas": 0.3828,
  "penarikan": "#950486 $0,11 In the queue (in payout, USDT BEP20); total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
   {
@@ -235,7 +235,8 @@
     "[23:22:00] [IG] Follow berhasil dilaporkan on_check",
     "[23:42:00] [IG] Profil target tidak tersedia, 0 follow dilaporkan",
     "[01:02:00] [IG] Follow berhasil dilaporkan on_check",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Follow berhasil dilaporkan on_check"
    ]
   },
   {
@@ -246,7 +247,8 @@
    "log": [
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -257,7 +259,8 @@
    "log": [
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -268,7 +271,8 @@
    "log": [
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -279,7 +283,8 @@
    "log": [
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -290,7 +295,8 @@
    "log": [
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -301,7 +307,8 @@
    "log": [
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -312,7 +319,8 @@
    "log": [
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[01:02:00] [IG] Slot kosong ronde ini, skip",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -324,7 +332,8 @@
     "[23:22:00] [IG] Dilewati pengawal challenge, skip",
     "[23:42:00] [IG] Dilewati pengawal challenge, skip",
     "[01:02:00] [IG] Dilewati pengawal challenge, skip",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Dilewati pengawal challenge, skip"
    ]
   },
   {
@@ -336,7 +345,8 @@
     "[23:22:00] [IG] Follow berhasil dilaporkan on_check",
     "[23:42:00] [IG] Profil target tidak tersedia, 0 follow dilaporkan",
     "[01:02:00] [IG] Follow berhasil dilaporkan on_check",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Follow berhasil dilaporkan on_check"
    ]
   },
   {
@@ -348,7 +358,8 @@
     "[23:22:00] [IG] Follow berhasil dilaporkan on_check",
     "[23:42:00] [IG] Profil target tidak tersedia, 0 follow dilaporkan",
     "[01:02:00] [IG] Follow berhasil dilaporkan on_check",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Follow berhasil dilaporkan on_check"
    ]
   },
   {
@@ -360,7 +371,8 @@
     "[23:22:00] [IG] Follow berhasil dilaporkan on_check",
     "[23:42:00] [IG] Profil target tidak tersedia, 0 follow dilaporkan",
     "[01:02:00] [IG] Follow berhasil dilaporkan on_check",
-    "[01:49:00] [IG] Terkonfirmasi (confirmed)"
+    "[01:49:00] [IG] Terkonfirmasi (confirmed)",
+    "[02:42:00] [IG] Follow berhasil dilaporkan on_check"
    ]
   },
   {
@@ -375,7 +387,8 @@
     "[22:31:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[22:45:00] [IG] Masih suspended, banding diajukan Indra, batch tidak dikerjakan",
     "[23:17:00] [IG] Masih suspended, banding sudah diajukan, batch tidak dikerjakan",
-    "[01:47:00] [IG] Masih suspended, batch tidak dikerjakan"
+    "[01:47:00] [IG] Masih suspended, batch tidak dikerjakan",
+    "[02:47:00] [IG] Masih suspended, batch tidak dikerjakan"
    ]
   }
  ]
