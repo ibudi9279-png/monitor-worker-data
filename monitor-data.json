@@ -1,5 +1,5 @@
 {
- "updated": "19 Des 2026, 19:42 WIB",
+ "updated": "19 Des 2026, 19:47 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -11,7 +11,7 @@
  "pendapatanManual": 0.002,
  "dicairkan": 7.69,
  "antreAmt": 0.11,
- "saldoGas": 0.2807,
+ "saldoGas": 0.3063,
  "penarikan": "#950486 $0,11 In the queue (in payout); total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
   {
@@ -384,7 +384,8 @@
     "[06:42:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
     "[16:22:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
     "[17:02:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
-    "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144"
+    "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144",
+    "[19:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012"
    ]
   },
   {
@@ -1200,7 +1201,8 @@
     "[06:42:00] [IG] Dilewati pengawal challenge, skip",
     "[16:22:00] [IG] Dilewati pengawal challenge, skip",
     "[17:02:00] [IG] Dilewati pengawal challenge, skip",
-    "[18:02:00] [IG] Tugas diterbitkan, dilewati pengawal challenge"
+    "[18:02:00] [IG] Tugas diterbitkan, dilewati pengawal challenge",
+    "[19:42:00] [IG] Dilewati pengawal challenge"
    ]
   },
   {
@@ -1362,7 +1364,8 @@
     "[06:42:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
     "[16:22:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
     "[17:02:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
-    "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144"
+    "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144",
+    "[19:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012"
    ]
   },
   {
@@ -1523,7 +1526,8 @@
     "[06:42:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
     "[16:22:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
     "[17:02:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
-    "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144"
+    "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144",
+    "[19:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012"
    ]
   },
   {
@@ -1684,7 +1688,8 @@
     "[06:42:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
     "[16:22:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
     "[17:02:00] [IG] Tugas follow diterbitkan - $0,0012, on_check",
-    "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144"
+    "[18:02:00] [IG] Tugas follow diterbitkan - $0,00144",
+    "[19:42:00] [IG] Follow berhasil dilaporkan on_check - $0,0012"
    ]
   },
   {
@@ -1795,7 +1800,8 @@
     "[Batch 258] [IG] Batch 258 terhenti 1/15 follow, akun Instagram suspended",
     "[06:31:00] [IG] Masih suspended, batch tidak dikerjakan",
     "[17:32:00] [IG] Masih suspended, batch tidak dikerjakan; saldo $0,2807, penarikan #950486 $0,11 In the queue",
-    "[18:47:00] [IG] Masih suspended, Batch 259 tidak dikerjakan"
+    "[18:47:00] [IG] Masih suspended, Batch 259 tidak dikerjakan",
+    "[19:31:00] [IG] Masih suspended, batch tidak dikerjakan"
    ]
   }
  ]
