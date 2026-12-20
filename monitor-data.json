@@ -1,5 +1,5 @@
 {
- "updated": "21 Des 2026, 01:26 WIB",
+ "updated": "21 Des 2026, 01:32 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -232,14 +232,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[22:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[22:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[23:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[23:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[00:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[00:22:00] [IG] Tugas follow diterbitkan - on_check",
-    "[00:42:00] [IG] Tugas follow diterbitkan - on_check"
+    "[00:42:00] [IG] Tugas follow diterbitkan - on_check",
+    "[01:22:00] [IG] Target tidak tersedia, follow gagal"
    ]
   },
   {
@@ -248,14 +248,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:42:00] [IG] Slot kosong ronde ini, skip",
     "[23:22:00] [IG] Slot kosong ronde ini, skip",
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[00:02:00] [IG] Slot kosong ronde ini, skip",
     "[00:22:00] [IG] Slot kosong ronde ini, skip",
-    "[00:42:00] [IG] Slot kosong ronde ini, skip"
+    "[00:42:00] [IG] Slot kosong ronde ini, skip",
+    "[01:22:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -264,14 +264,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:42:00] [IG] Slot kosong ronde ini, skip",
     "[23:22:00] [IG] Slot kosong ronde ini, skip",
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[00:02:00] [IG] Slot kosong ronde ini, skip",
     "[00:22:00] [IG] Slot kosong ronde ini, skip",
-    "[00:42:00] [IG] Slot kosong ronde ini, skip"
+    "[00:42:00] [IG] Slot kosong ronde ini, skip",
+    "[01:22:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -280,14 +280,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:42:00] [IG] Slot kosong ronde ini, skip",
     "[23:22:00] [IG] Slot kosong ronde ini, skip",
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[00:02:00] [IG] Slot kosong ronde ini, skip",
     "[00:22:00] [IG] Slot kosong ronde ini, skip",
-    "[00:42:00] [IG] Slot kosong ronde ini, skip"
+    "[00:42:00] [IG] Slot kosong ronde ini, skip",
+    "[01:22:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -296,14 +296,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:42:00] [IG] Slot kosong ronde ini, skip",
     "[23:22:00] [IG] Slot kosong ronde ini, skip",
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[00:02:00] [IG] Slot kosong ronde ini, skip",
     "[00:22:00] [IG] Slot kosong ronde ini, skip",
-    "[00:42:00] [IG] Slot kosong ronde ini, skip"
+    "[00:42:00] [IG] Slot kosong ronde ini, skip",
+    "[01:22:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -312,14 +312,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:42:00] [IG] Slot kosong ronde ini, skip",
     "[23:22:00] [IG] Slot kosong ronde ini, skip",
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[00:02:00] [IG] Slot kosong ronde ini, skip",
     "[00:22:00] [IG] Slot kosong ronde ini, skip",
-    "[00:42:00] [IG] Slot kosong ronde ini, skip"
+    "[00:42:00] [IG] Slot kosong ronde ini, skip",
+    "[01:22:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -328,14 +328,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:42:00] [IG] Slot kosong ronde ini, skip",
     "[23:22:00] [IG] Slot kosong ronde ini, skip",
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[00:02:00] [IG] Slot kosong ronde ini, skip",
     "[00:22:00] [IG] Slot kosong ronde ini, skip",
-    "[00:42:00] [IG] Slot kosong ronde ini, skip"
+    "[00:42:00] [IG] Slot kosong ronde ini, skip",
+    "[01:22:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -344,14 +344,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:22:00] [IG] Slot kosong ronde ini, skip",
     "[22:42:00] [IG] Slot kosong ronde ini, skip",
     "[23:22:00] [IG] Slot kosong ronde ini, skip",
     "[23:42:00] [IG] Slot kosong ronde ini, skip",
     "[00:02:00] [IG] Slot kosong ronde ini, skip",
     "[00:22:00] [IG] Slot kosong ronde ini, skip",
-    "[00:42:00] [IG] Slot kosong ronde ini, skip"
+    "[00:42:00] [IG] Slot kosong ronde ini, skip",
+    "[01:22:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -360,14 +360,14 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Dilewati pengawal challenge, skip",
     "[22:22:00] [IG] Dilewati pengawal challenge, skip",
     "[22:42:00] [IG] Dilewati pengawal challenge, skip",
     "[23:22:00] [IG] Dilewati pengawal challenge, skip",
     "[23:42:00] [IG] Dilewati pengawal challenge, skip",
     "[00:02:00] [IG] Dilewati pengawal challenge, skip",
     "[00:22:00] [IG] Dilewati pengawal challenge, skip",
-    "[00:42:00] [IG] Dilewati pengawal challenge, skip"
+    "[00:42:00] [IG] Dilewati pengawal challenge, skip",
+    "[01:22:00] [IG] Dilewati pengawal challenge, skip"
    ]
   },
   {
@@ -376,14 +376,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[22:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[22:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[23:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[23:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[00:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[00:22:00] [IG] Tugas follow diterbitkan - on_check",
-    "[00:42:00] [IG] Tugas follow diterbitkan - on_check"
+    "[00:42:00] [IG] Tugas follow diterbitkan - on_check",
+    "[01:22:00] [IG] Target tidak tersedia, follow gagal"
    ]
   },
   {
@@ -392,14 +392,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[22:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[22:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[23:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[23:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[00:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[00:22:00] [IG] Tugas follow diterbitkan - on_check",
-    "[00:42:00] [IG] Tugas follow diterbitkan - on_check"
+    "[00:42:00] [IG] Tugas follow diterbitkan - on_check",
+    "[01:22:00] [IG] Target tidak tersedia, follow gagal"
    ]
   },
   {
@@ -408,14 +408,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[21:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[22:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[22:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[23:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[23:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[00:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[00:22:00] [IG] Tugas follow diterbitkan - on_check",
-    "[00:42:00] [IG] Tugas follow diterbitkan - on_check"
+    "[00:42:00] [IG] Tugas follow diterbitkan - on_check",
+    "[01:22:00] [IG] Target tidak tersedia, follow gagal"
    ]
   },
   {
