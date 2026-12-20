@@ -1,5 +1,5 @@
 {
- "updated": "20 Des 2026, 08:22 WIB",
+ "updated": "20 Des 2026, 08:27 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -232,14 +232,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[03:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[04:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[04:44:00] [IG] Tugas follow diterbitkan - on_check",
     "[05:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[06:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[06:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[07:02:00] [IG] Tugas follow diterbitkan - on_check",
-    "[07:42:00] [IG] Tugas follow diterbitkan - on_check"
+    "[07:42:00] [IG] Tugas follow diterbitkan - on_check",
+    "[08:22:00] [IG] Target tidak tersedia, follow gagal"
    ]
   },
   {
@@ -360,14 +360,14 @@
    "status": "PAUSE",
    "earn": null,
    "log": [
-    "[03:22:00] [IG] Dilewati pengawal challenge, skip",
     "[04:02:00] [IG] Dilewati pengawal challenge, skip",
     "[04:44:00] [IG] Dilewati pengawal challenge, skip",
     "[05:02:00] [IG] Dilewati pengawal challenge, skip",
     "[06:02:00] [IG] Dilewati pengawal challenge, skip",
     "[06:42:00] [IG] Dilewati pengawal challenge, skip",
     "[07:02:00] [IG] Dilewati pengawal challenge, skip",
-    "[07:42:00] [IG] Dilewati pengawal challenge, skip"
+    "[07:42:00] [IG] Dilewati pengawal challenge, skip",
+    "[08:22:00] [IG] Dilewati pengawal challenge, skip"
    ]
   },
   {
@@ -376,14 +376,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[03:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[04:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[04:44:00] [IG] Tugas follow diterbitkan - on_check",
     "[05:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[06:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[06:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[07:02:00] [IG] Tugas follow diterbitkan - on_check",
-    "[07:42:00] [IG] Tugas follow diterbitkan - on_check"
+    "[07:42:00] [IG] Tugas follow diterbitkan - on_check",
+    "[08:22:00] [IG] Target tidak tersedia, follow gagal"
    ]
   },
   {
@@ -392,14 +392,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[03:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[04:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[04:44:00] [IG] Tugas follow diterbitkan - on_check",
     "[05:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[06:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[06:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[07:02:00] [IG] Tugas follow diterbitkan - on_check",
-    "[07:42:00] [IG] Tugas follow diterbitkan - on_check"
+    "[07:42:00] [IG] Tugas follow diterbitkan - on_check",
+    "[08:22:00] [IG] Target tidak tersedia, follow gagal"
    ]
   },
   {
@@ -408,14 +408,14 @@
    "status": "JALAN",
    "earn": null,
    "log": [
-    "[03:22:00] [IG] Tugas follow diterbitkan - on_check",
     "[04:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[04:44:00] [IG] Tugas follow diterbitkan - on_check",
     "[05:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[06:02:00] [IG] Tugas follow diterbitkan - on_check",
     "[06:42:00] [IG] Tugas follow diterbitkan - on_check",
     "[07:02:00] [IG] Tugas follow diterbitkan - on_check",
-    "[07:42:00] [IG] Tugas follow diterbitkan - on_check"
+    "[07:42:00] [IG] Tugas follow diterbitkan - on_check",
+    "[08:22:00] [IG] Target tidak tersedia, follow gagal"
    ]
   },
   {
