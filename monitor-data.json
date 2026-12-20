@@ -1,5 +1,5 @@
 {
- "updated": "20 Des 2026, 22:17 WIB",
+ "updated": "20 Des 2026, 22:22 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -425,14 +425,14 @@
    "earn": 0.002,
    "ok": 1,
    "log": [
-    "[20:16:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
-    "[20:22:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[20:27:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[20:33:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[20:38:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[20:43:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[20:47:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
-    "[20:53:00] [IG] Sesi profil default di halaman login, status belum terverifikasi, batch tidak dimulai"
+    "[20:53:00] [IG] Sesi profil default di halaman login, status belum terverifikasi, batch tidak dimulai",
+    "[20:47:00] [IG] Sesi di halaman login, status belum terverifikasi, batch 0/15",
+    "[21:17:00] [IG] Sesi di halaman login, status belum terverifikasi, batch 0/15"
    ]
   }
  ]
