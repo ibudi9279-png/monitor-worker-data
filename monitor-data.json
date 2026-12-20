@@ -1,5 +1,5 @@
 {
- "updated": "20 Des 2026, 18:32 WIB",
+ "updated": "20 Des 2026, 18:37 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -11,7 +11,7 @@
  "pendapatanManual": 0.002,
  "dicairkan": 7.69,
  "antreAmt": 0,
- "saldoGas": 0.6604,
+ "saldoGas": 0.6652,
  "penarikan": "#950486 $0,11 ditolak/dikembalikan 20 Des, tidak antre; payout ditolak sampai Instagram @deskura.id pulih; total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
   {
@@ -425,14 +425,14 @@
    "earn": 0.002,
    "ok": 1,
    "log": [
-    "[17:32:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[17:47:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[18:02:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[18:11:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[18:16:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[18:21:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[18:26:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
-    "[18:31:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai"
+    "[18:31:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
+    "[18:37:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai"
    ]
   }
  ]
