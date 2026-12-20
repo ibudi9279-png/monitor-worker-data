@@ -1,10 +1,10 @@
 {
- "updated": "21 Des 2026, 03:42 WIB",
+ "updated": "21 Des 2026, 03:47 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
  "pause": 2,
- "tugasApi": 169,
+ "tugasApi": 173,
  "tugasManual": 1,
  "pendapatanTotal": 0.002,
  "pendapatanApi": 0,
@@ -240,7 +240,8 @@
     "[02:22:00] [IG] Target tidak tersedia, follow gagal",
     "[02:42:00] [IG] Follow berhasil, dilaporkan on_check",
     "[03:02:00] [IG] Follow berhasil, dilaporkan on_check",
-    "[03:22:00] [IG] Follow berhasil, dilaporkan on_check"
+    "[03:22:00] [IG] Follow berhasil, dilaporkan on_check",
+    "[03:42:00] [IG] Follow berhasil, dilaporkan on_check"
    ]
   },
   {
@@ -257,7 +258,8 @@
     "[02:22:00] [IG] Slot kosong ronde ini, skip",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
     "[03:02:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[03:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -274,7 +276,8 @@
     "[02:22:00] [IG] Slot kosong ronde ini, skip",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
     "[03:02:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[03:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -291,7 +294,8 @@
     "[02:22:00] [IG] Slot kosong ronde ini, skip",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
     "[03:02:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[03:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -308,7 +312,8 @@
     "[02:22:00] [IG] Slot kosong ronde ini, skip",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
     "[03:02:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[03:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -325,7 +330,8 @@
     "[02:22:00] [IG] Slot kosong ronde ini, skip",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
     "[03:02:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[03:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -342,7 +348,8 @@
     "[02:22:00] [IG] Slot kosong ronde ini, skip",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
     "[03:02:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[03:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -359,7 +366,8 @@
     "[02:22:00] [IG] Slot kosong ronde ini, skip",
     "[02:42:00] [IG] Slot kosong ronde ini, skip",
     "[03:02:00] [IG] Slot kosong ronde ini, skip",
-    "[03:22:00] [IG] Slot kosong ronde ini, skip"
+    "[03:22:00] [IG] Slot kosong ronde ini, skip",
+    "[03:42:00] [IG] Slot kosong ronde ini, skip"
    ]
   },
   {
@@ -376,7 +384,8 @@
     "[02:22:00] [IG] Dilewati pengawal challenge, skip",
     "[02:42:00] [IG] Dilewati pengawal challenge, skip",
     "[03:02:00] [IG] Dilewati pengawal challenge, skip",
-    "[03:22:00] [IG] Dilewati pengawal challenge, skip"
+    "[03:22:00] [IG] Dilewati pengawal challenge, skip",
+    "[03:42:00] [IG] Dilewati pengawal challenge, skip"
    ]
   },
   {
@@ -393,7 +402,8 @@
     "[02:22:00] [IG] Target tidak tersedia, follow gagal",
     "[02:42:00] [IG] Follow berhasil, dilaporkan on_check",
     "[03:02:00] [IG] Follow berhasil, dilaporkan on_check",
-    "[03:22:00] [IG] Follow berhasil, dilaporkan on_check"
+    "[03:22:00] [IG] Follow berhasil, dilaporkan on_check",
+    "[03:42:00] [IG] Follow berhasil, dilaporkan on_check"
    ]
   },
   {
@@ -410,7 +420,8 @@
     "[02:22:00] [IG] Target tidak tersedia, follow gagal",
     "[02:42:00] [IG] Follow berhasil, dilaporkan on_check",
     "[03:02:00] [IG] Follow berhasil, dilaporkan on_check",
-    "[03:22:00] [IG] Follow berhasil, dilaporkan on_check"
+    "[03:22:00] [IG] Follow berhasil, dilaporkan on_check",
+    "[03:42:00] [IG] Follow berhasil, dilaporkan on_check"
    ]
   },
   {
@@ -427,7 +438,8 @@
     "[02:22:00] [IG] Target tidak tersedia, follow gagal",
     "[02:42:00] [IG] Follow berhasil, dilaporkan on_check",
     "[03:02:00] [IG] Follow berhasil, dilaporkan on_check",
-    "[03:22:00] [IG] Follow berhasil, dilaporkan on_check"
+    "[03:22:00] [IG] Follow berhasil, dilaporkan on_check",
+    "[03:42:00] [IG] Follow berhasil, dilaporkan on_check"
    ]
   },
   {
