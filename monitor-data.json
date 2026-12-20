@@ -1,10 +1,10 @@
 {
- "updated": "20 Des 2026, 19:36 WIB",
+ "updated": "20 Des 2026, 19:42 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
  "pause": 2,
- "tugasApi": 105,
+ "tugasApi": 109,
  "tugasManual": 1,
  "pendapatanTotal": 0.002,
  "pendapatanApi": 0,
@@ -425,14 +425,14 @@
    "earn": 0.002,
    "ok": 1,
    "log": [
-    "[19:02:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[19:07:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[19:13:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[19:17:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[19:22:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[19:26:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
     "[19:32:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
-    "[19:36:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai"
+    "[19:36:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai",
+    "[19:42:00] [IG] Masih suspended, banding ditinjau, batch tidak dimulai"
    ]
   }
  ]
