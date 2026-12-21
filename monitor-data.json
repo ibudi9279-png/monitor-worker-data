@@ -1,5 +1,5 @@
 {
- "updated": "21 Des 2026, 22:47 WIB",
+ "updated": "21 Des 2026, 22:52 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -11,8 +11,8 @@
  "pendapatanManual": 0.002,
  "dicairkan": 7.69,
  "antreAmt": 0,
- "saldoGas": 0.8684,
- "penarikan": "#950486 $0,11 ditolak/dikembalikan, tidak antre; saldo $0,8684 (dapat ditarik $0,54, frozen $0,32); Support tiket #5088311: penutupan belum tersedia; unlink @deskura.id tidak gratis, mengembalikan penghasilan $7,65 dan saldo kurang sekitar $6,78, belum di-unlink, keputusan ditunggu; total dicairkan $7,69 dari 38 penarikan",
+ "saldoGas": 0.8876,
+ "penarikan": "#950486 $0,11 ditolak/dikembalikan, tidak antre; saldo $0,8876 (dapat ditarik $0,54, frozen $0,34); Support tiket #5088311: penutupan belum tersedia; unlink @deskura.id tidak gratis, mengembalikan penghasilan $7,65 dan saldo kurang sekitar $6,76, belum di-unlink, keputusan ditunggu; total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
   {
    "no": "#950486",
