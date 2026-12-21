@@ -1,5 +1,5 @@
 {
- "updated": "21 Des 2026, 17:57 WIB",
+ "updated": "21 Des 2026, 18:02 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -882,7 +882,8 @@
     "[13:17:00] [IG] Batch tidak dimulai 0/15, keputusan unlink ditunggu",
     "[14:32:00] [IG] Batch tidak dimulai 0/15, akun dinonaktifkan, keputusan unlink ditunggu",
     "[15:47:00] [IG] Batch tidak dimulai 0/15, akun dinonaktifkan, keputusan unlink ditunggu",
-    "[16:47:00] [IG] Batch tidak dimulai 0/15, akun dinonaktifkan, keputusan unlink ditunggu"
+    "[16:47:00] [IG] Batch tidak dimulai 0/15, akun dinonaktifkan, keputusan unlink ditunggu",
+    "[17:32:00] [IG] Batch tidak dimulai 0/15, akun dinonaktifkan, keputusan unlink ditunggu"
    ]
   }
  ]
