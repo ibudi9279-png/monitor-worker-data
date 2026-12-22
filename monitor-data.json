@@ -1,5 +1,5 @@
 {
- "updated": "23 Des 2026, 06:07 WIB",
+ "updated": "23 Des 2026, 06:14 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -2201,7 +2201,10 @@
     "[06:02:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean",
     "[06:07:00] [IG] Batch manual tetap ditahan 0/15, tidak ada tugas",
     "[06:07:00] [IG] Saldo gas $0,9681, dapat ditarik $0,79, frozen $0,17",
-    "[06:07:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean"
+    "[06:07:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean",
+    "[06:14:00] [IG] Batch manual tetap ditahan 0/15, tidak ada tugas",
+    "[06:14:00] [IG] Saldo gas $0,9681, dapat ditarik $0,79, frozen $0,17",
+    "[06:14:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean"
    ]
   }
  ]
