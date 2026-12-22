@@ -1,5 +1,5 @@
 {
- "updated": "22 Des 2026, 09:47 WIB",
+ "updated": "22 Des 2026, 09:52 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -11,8 +11,8 @@
  "pendapatanManual": 0.002,
  "dicairkan": 7.69,
  "antreAmt": 0,
- "saldoGas": 0.9433,
- "penarikan": "#950486 $0,11 ditolak/dikembalikan, tidak antre; saldo $0,9433 (dapat ditarik $0,79, frozen $0,15); Support tiket #5088311: penutupan belum tersedia; unlink @deskura.id tidak gratis, mengembalikan penghasilan $7,65 dan saldo kurang sekitar $6,71, belum di-unlink, keputusan ditunggu; total dicairkan $7,69 dari 38 penarikan",
+ "saldoGas": 0.9481,
+ "penarikan": "#950486 $0,11 ditolak/dikembalikan, tidak antre; saldo $0,9481 (dapat ditarik $0,79, frozen $0,15); Support tiket #5088311: penutupan belum tersedia; unlink @deskura.id tidak gratis, mengembalikan penghasilan $7,65 dan saldo kurang sekitar $6,70, belum di-unlink, keputusan ditunggu; total dicairkan $7,69 dari 38 penarikan",
  "penarikanList": [
   {
    "no": "#950486",
@@ -1474,7 +1474,9 @@
     "[07:32:00] [IG] Batch tidak dimulai 0/15, akun Not found",
     "[07:32:00] [IG] Saldo gas $0,9433, dapat ditarik $0,9433, frozen $0",
     "[08:17:00] [IG] Batch tidak dimulai 0/15, akun Not found",
-    "[08:17:00] [IG] Saldo gas $0,9433, dapat ditarik $0,79, frozen $0,15"
+    "[08:17:00] [IG] Saldo gas $0,9433, dapat ditarik $0,79, frozen $0,15",
+    "[09:32:00] [IG] Batch manual ditahan 0/15, akun Not found",
+    "[09:32:00] [IG] Saldo gas $0,9481, dapat ditarik $0,79, frozen $0,15"
    ]
   }
  ]
