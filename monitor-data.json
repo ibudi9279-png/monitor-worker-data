@@ -1,5 +1,5 @@
 {
- "updated": "22 Des 2026, 13:50 WIB",
+ "updated": "22 Des 2026, 13:54 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -1626,7 +1626,9 @@
     "[11:17:00] [IG] Batch manual ditahan 0/15, akun Not found",
     "[11:17:00] [IG] Saldo gas $0,9481, dapat ditarik $0,79, frozen $0,15",
     "[12:31:00] [IG] Batch manual ditahan 0/15, akun Not found",
-    "[12:31:00] [IG] Saldo gas $0,9533, dapat ditarik $0,79, frozen $0,16"
+    "[12:31:00] [IG] Saldo gas $0,9533, dapat ditarik $0,79, frozen $0,16",
+    "[13:48:00] [IG] Batch manual ditahan 0/15, akun Not found",
+    "[13:48:00] [IG] Saldo gas $0,9533, dapat ditarik $0,79, frozen $0,16"
    ]
   }
  ]
