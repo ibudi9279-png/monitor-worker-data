@@ -1,5 +1,5 @@
 {
- "updated": "24 Des 2026, 04:41 WIB",
+ "updated": "24 Des 2026, 04:46 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -430,7 +430,8 @@
     "[03:23:00] [IG] Target tidak tersedia, follow gagal",
     "[03:43:00] [IG] Target tidak tersedia, follow gagal",
     "[04:03:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
-    "[04:24:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan"
+    "[04:24:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
+    "[04:43:00] [IG] Target tidak tersedia, follow gagal"
    ],
    "ok": true
   },
@@ -615,7 +616,8 @@
     "[03:23:00] [IG] Slot kosong ronde ini, skip",
     "[03:43:00] [IG] Slot kosong ronde ini, skip",
     "[04:03:00] [IG] Slot kosong ronde ini, skip",
-    "[04:24:00] [IG] Slot kosong ronde ini, skip"
+    "[04:24:00] [IG] Slot kosong ronde ini, skip",
+    "[04:43:00] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -800,7 +802,8 @@
     "[03:23:00] [IG] Slot kosong ronde ini, skip",
     "[03:43:00] [IG] Slot kosong ronde ini, skip",
     "[04:03:00] [IG] Slot kosong ronde ini, skip",
-    "[04:24:00] [IG] Slot kosong ronde ini, skip"
+    "[04:24:00] [IG] Slot kosong ronde ini, skip",
+    "[04:43:00] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -985,7 +988,8 @@
     "[03:23:00] [IG] Slot kosong ronde ini, skip",
     "[03:43:00] [IG] Slot kosong ronde ini, skip",
     "[04:03:00] [IG] Slot kosong ronde ini, skip",
-    "[04:24:00] [IG] Slot kosong ronde ini, skip"
+    "[04:24:00] [IG] Slot kosong ronde ini, skip",
+    "[04:43:00] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -1170,7 +1174,8 @@
     "[03:23:00] [IG] Slot kosong ronde ini, skip",
     "[03:43:00] [IG] Slot kosong ronde ini, skip",
     "[04:03:00] [IG] Slot kosong ronde ini, skip",
-    "[04:24:00] [IG] Slot kosong ronde ini, skip"
+    "[04:24:00] [IG] Slot kosong ronde ini, skip",
+    "[04:43:00] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -1355,7 +1360,8 @@
     "[03:23:00] [IG] Slot kosong ronde ini, skip",
     "[03:43:00] [IG] Slot kosong ronde ini, skip",
     "[04:03:00] [IG] Slot kosong ronde ini, skip",
-    "[04:24:00] [IG] Slot kosong ronde ini, skip"
+    "[04:24:00] [IG] Slot kosong ronde ini, skip",
+    "[04:43:00] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -1540,7 +1546,8 @@
     "[03:23:00] [IG] Slot kosong ronde ini, skip",
     "[03:43:00] [IG] Slot kosong ronde ini, skip",
     "[04:03:00] [IG] Slot kosong ronde ini, skip",
-    "[04:24:00] [IG] Slot kosong ronde ini, skip"
+    "[04:24:00] [IG] Slot kosong ronde ini, skip",
+    "[04:43:00] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -1725,7 +1732,8 @@
     "[03:23:00] [IG] Slot kosong ronde ini, skip",
     "[03:43:00] [IG] Slot kosong ronde ini, skip",
     "[04:03:00] [IG] Slot kosong ronde ini, skip",
-    "[04:24:00] [IG] Slot kosong ronde ini, skip"
+    "[04:24:00] [IG] Slot kosong ronde ini, skip",
+    "[04:43:00] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -1909,7 +1917,8 @@
     "[03:23:00] [IG] Dilewati pengawal challenge, skip",
     "[03:43:00] [IG] Dilewati pengawal challenge, skip",
     "[04:03:00] [IG] Dilewati pengawal challenge, skip",
-    "[04:24:00] [IG] Dilewati pengawal challenge, skip"
+    "[04:24:00] [IG] Dilewati pengawal challenge, skip",
+    "[04:43:00] [IG] Dilewati pengawal challenge, skip"
    ],
    "ok": true
   },
@@ -2116,7 +2125,8 @@
     "[03:23:00] [IG] Target tidak tersedia, follow gagal",
     "[03:43:00] [IG] Target tidak tersedia, follow gagal",
     "[04:03:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
-    "[04:24:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan"
+    "[04:24:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
+    "[04:43:00] [IG] Target tidak tersedia, follow gagal"
    ],
    "ok": true
   },
@@ -2323,7 +2333,8 @@
     "[03:23:00] [IG] Target tidak tersedia, follow gagal",
     "[03:43:00] [IG] Target tidak tersedia, follow gagal",
     "[04:03:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
-    "[04:24:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan"
+    "[04:24:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
+    "[04:43:00] [IG] Target tidak tersedia, follow gagal"
    ],
    "ok": true
   },
@@ -2531,7 +2542,8 @@
     "[03:23:00] [IG] Target tidak tersedia, follow gagal",
     "[03:43:00] [IG] Target tidak tersedia, follow gagal",
     "[04:03:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
-    "[04:24:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan"
+    "[04:24:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
+    "[04:43:00] [IG] Target tidak tersedia, follow gagal"
    ],
    "ok": true
   },
@@ -3764,7 +3776,10 @@
     "[04:31:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean",
     "[04:41:00] [IG] Batch manual tetap ditahan 0/15, tidak ada tugas",
     "[04:41:00] [IG] Saldo gas $0,9856, dapat ditarik $0,94, frozen $0,04",
-    "[04:41:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean"
+    "[04:41:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean",
+    "[04:46:00] [IG] Batch manual tetap ditahan 0/15, tidak ada tugas",
+    "[04:46:00] [IG] Saldo gas $0,9856, dapat ditarik $0,94, frozen $0,04",
+    "[04:46:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean"
    ]
   }
  ]
