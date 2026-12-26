@@ -1,5 +1,5 @@
 {
- "updated": "26 Des 2026, 10:58 WIB",
+ "updated": "26 Des 2026, 11:03 WIB",
  "kurs": 16800,
  "aktif": 11,
  "totalAkun": 13,
@@ -7792,7 +7792,11 @@
     "[10:58:00] [IG] Batch manual tetap ditahan 0/15, sesi gas tidak login sejak 24 Des 15:16 WIB",
     "[10:58:00] [IG] Saldo gas terakhir $1,0052, dapat ditarik $0,97, frozen $0,03",
     "[10:58:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean",
-    "[10:58:00] [IG] Cek konfirmasi API 10:58 WIB: 12/12 terkonfirmasi"
+    "[10:58:00] [IG] Cek konfirmasi API 10:58 WIB: 12/12 terkonfirmasi",
+    "[11:03:00] [IG] Batch manual tetap ditahan 0/15, sesi gas tidak login sejak 24 Des 15:16 WIB",
+    "[11:03:00] [IG] Saldo gas terakhir $1,0052, dapat ditarik $0,97, frozen $0,03",
+    "[11:03:00] [IG] Penarikan #950486 $0,11 ditolak, tidak ada antrean",
+    "[11:03:00] [IG] Cek konfirmasi API 11:03 WIB: 12/12 terkonfirmasi"
    ]
   }
  ]
