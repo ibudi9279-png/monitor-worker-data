@@ -1,9 +1,9 @@
 {
- "updated": "29 Des 2026, 16:56 WIB",
+ "updated": "29 Des 2026, 17:02 WIB",
  "kurs": 16800,
- "aktif": 11,
+ "aktif": 10,
  "totalAkun": 13,
- "pause": 2,
+ "pause": 3,
  "tugasApi": 427,
  "tugasManual": 1,
  "pendapatanTotal": 0.2858,
@@ -4566,7 +4566,7 @@
   {
    "name": "@akntb140",
    "kind": "IG:FLW",
-   "status": "JALAN",
+   "status": "PAUSE",
    "earn": null,
    "log": [
     "[03:43:00] [IG] Target tidak tersedia, follow gagal",
@@ -4813,7 +4813,7 @@
     "[15:22] [IG] Target tidak tersedia, follow gagal",
     "[15:43] [IG] Target tidak tersedia, follow gagal",
     "[16:05] [IG] Target tidak tersedia, follow gagal",
-    "[16:42] [IG] Target tidak tersedia, follow gagal",
+    "[16:42] [IG] Verifikasi manusia, berhenti tanpa klik",
     "[17:02] [IG] Target tidak tersedia, follow gagal",
     "[17:24] [IG] Target tidak tersedia, follow gagal",
     "[17:42] [IG] Target tidak tersedia, follow gagal",
@@ -4880,11 +4880,11 @@
     "[14:42] [IG] Target tidak tersedia, follow gagal",
     "[15:02] [IG] Target tidak tersedia, follow gagal",
     "[15:52] [IG] Hasil ronde belum diketahui saat catatan ditutup",
-    "[16:02] [IG] Target tidak tersedia, follow gagal",
-    "[16:22] [IG] Target tidak tersedia, follow gagal",
-    "[16:42] [IG] Target tidak tersedia, follow gagal",
+    "[16:02] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[16:22] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[16:42] [IG] Verifikasi manusia, berhenti tanpa klik",
     "[17:02] [IG] Target tidak tersedia, follow gagal",
-    "[16:42] [IG] Target tidak tersedia, follow gagal",
+    "[16:42] [IG] Verifikasi manusia, berhenti tanpa klik",
     "[17:02] [IG] Target tidak tersedia, follow gagal",
     "[17:22] [IG] Target tidak tersedia, follow gagal",
     "[17:42] [IG] Target tidak tersedia, follow gagal",
@@ -4952,9 +4952,9 @@
     "[15:02] [IG] Target tidak tersedia, follow gagal",
     "[15:22] [IG] Target tidak tersedia, follow gagal",
     "[15:42] [IG] Target tidak tersedia, follow gagal",
-    "[16:02] [IG] Target tidak tersedia, follow gagal",
-    "[16:22] [IG] Target tidak tersedia, follow gagal",
-    "[16:42] [IG] Target tidak tersedia, follow gagal"
+    "[16:02] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[16:22] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[16:42] [IG] Verifikasi manusia, berhenti tanpa klik"
    ],
    "ok": true
   },
@@ -5244,7 +5244,8 @@
     "[14:48] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
     "[14:53] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
     "[14:57] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
-    "[15:02] [IG] Sesi gas masih di halaman login, batch ditahan 0/15"
+    "[15:02] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
+    "[16:47] [IG] Sesi gas masih di halaman login, batch ditahan 0/15"
    ]
   }
  ]
