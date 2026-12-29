@@ -1,5 +1,5 @@
 {
- "updated": "29 Des 2026, 21:21 WIB",
+ "updated": "29 Des 2026, 21:27 WIB",
  "kurs": 16800,
  "aktif": 10,
  "totalAkun": 13,
@@ -630,7 +630,8 @@
     "[20:02] [IG] Target tidak tersedia, follow gagal",
     "[20:22] [IG] Follow berhasil 1",
     "[20:42] [IG] Target tidak tersedia, follow gagal",
-    "[21:02] [IG] Target tidak tersedia, follow gagal"
+    "[21:02] [IG] Target tidak tersedia, follow gagal",
+    "[21:22] [IG] Target tidak tersedia, follow gagal"
    ],
    "ok": true
   },
@@ -1037,7 +1038,8 @@
     "[20:02] [IG] Slot kosong ronde ini, skip",
     "[20:22] [IG] Slot kosong ronde ini, skip",
     "[20:42] [IG] Slot kosong ronde ini, skip",
-    "[21:02] [IG] Slot kosong ronde ini, skip"
+    "[21:02] [IG] Slot kosong ronde ini, skip",
+    "[21:22] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -1444,7 +1446,8 @@
     "[20:02] [IG] Slot kosong ronde ini, skip",
     "[20:22] [IG] Slot kosong ronde ini, skip",
     "[20:42] [IG] Slot kosong ronde ini, skip",
-    "[21:02] [IG] Slot kosong ronde ini, skip"
+    "[21:02] [IG] Slot kosong ronde ini, skip",
+    "[21:22] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -1851,7 +1854,8 @@
     "[20:02] [IG] Slot kosong ronde ini, skip",
     "[20:22] [IG] Slot kosong ronde ini, skip",
     "[20:42] [IG] Slot kosong ronde ini, skip",
-    "[21:02] [IG] Slot kosong ronde ini, skip"
+    "[21:02] [IG] Slot kosong ronde ini, skip",
+    "[21:22] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -2258,7 +2262,8 @@
     "[20:02] [IG] Slot kosong ronde ini, skip",
     "[20:22] [IG] Slot kosong ronde ini, skip",
     "[20:42] [IG] Slot kosong ronde ini, skip",
-    "[21:02] [IG] Slot kosong ronde ini, skip"
+    "[21:02] [IG] Slot kosong ronde ini, skip",
+    "[21:22] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -2665,7 +2670,8 @@
     "[20:02] [IG] Slot kosong ronde ini, skip",
     "[20:22] [IG] Slot kosong ronde ini, skip",
     "[20:42] [IG] Slot kosong ronde ini, skip",
-    "[21:02] [IG] Slot kosong ronde ini, skip"
+    "[21:02] [IG] Slot kosong ronde ini, skip",
+    "[21:22] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -3072,7 +3078,8 @@
     "[20:02] [IG] Slot kosong ronde ini, skip",
     "[20:22] [IG] Slot kosong ronde ini, skip",
     "[20:42] [IG] Slot kosong ronde ini, skip",
-    "[21:02] [IG] Slot kosong ronde ini, skip"
+    "[21:02] [IG] Slot kosong ronde ini, skip",
+    "[21:22] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -3479,7 +3486,8 @@
     "[20:02] [IG] Slot kosong ronde ini, skip",
     "[20:22] [IG] Slot kosong ronde ini, skip",
     "[20:42] [IG] Slot kosong ronde ini, skip",
-    "[21:02] [IG] Slot kosong ronde ini, skip"
+    "[21:02] [IG] Slot kosong ronde ini, skip",
+    "[21:22] [IG] Slot kosong ronde ini, skip"
    ],
    "ok": true
   },
@@ -3886,7 +3894,8 @@
     "[20:02] [IG] Dilewati pengawal challenge, skip",
     "[20:22] [IG] Dilewati pengawal challenge, skip",
     "[20:42] [IG] Dilewati pengawal challenge, skip",
-    "[21:02] [IG] Dilewati pengawal challenge, skip"
+    "[21:02] [IG] Dilewati pengawal challenge, skip",
+    "[21:22] [IG] Dilewati pengawal challenge, skip"
    ],
    "ok": true
   },
@@ -4294,7 +4303,8 @@
     "[20:02] [IG] Target tidak tersedia, follow gagal",
     "[20:22] [IG] Follow berhasil 1",
     "[20:42] [IG] Target tidak tersedia, follow gagal",
-    "[21:02] [IG] Target tidak tersedia, follow gagal"
+    "[21:02] [IG] Target tidak tersedia, follow gagal",
+    "[21:22] [IG] Target tidak tersedia, follow gagal"
    ],
    "ok": true
   },
@@ -4702,7 +4712,8 @@
     "[20:02] [IG] Target tidak tersedia, follow gagal",
     "[20:22] [IG] Follow berhasil 1",
     "[20:42] [IG] Target tidak tersedia, follow gagal",
-    "[21:02] [IG] Target tidak tersedia, follow gagal"
+    "[21:02] [IG] Target tidak tersedia, follow gagal",
+    "[21:22] [IG] Target tidak tersedia, follow gagal"
    ],
    "ok": true
   },
@@ -5110,7 +5121,8 @@
     "[20:02] [IG] Verifikasi manusia, berhenti tanpa klik",
     "[20:22] [IG] Verifikasi manusia, berhenti tanpa klik",
     "[20:42] [IG] Verifikasi manusia, berhenti tanpa klik",
-    "[21:02] [IG] Verifikasi manusia, berhenti tanpa klik"
+    "[21:02] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[21:22] [IG] Verifikasi manusia, berhenti tanpa klik"
    ],
    "ok": true
   },
