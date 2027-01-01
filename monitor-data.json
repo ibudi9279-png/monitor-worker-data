@@ -1,13 +1,13 @@
 {
- "updated": "2 Jan 2027, 02:48 WIB",
+ "updated": "2 Jan 2027, 03:50 WIB",
  "kurs": 16800,
  "aktif": 10,
  "totalAkun": 13,
  "pause": 3,
- "tugasApi": 453,
+ "tugasApi": 459,
  "tugasManual": 1,
- "pendapatanTotal": 0.2954,
- "pendapatanApi": 0.2934,
+ "pendapatanTotal": 0.3038,
+ "pendapatanApi": 0.3018,
  "pendapatanManual": 0.002,
  "dicairkan": 7.69,
  "antreAmt": 0,
@@ -230,7 +230,7 @@
    "name": "@akntb40",
    "kind": "IG:FLW",
    "status": "JALAN",
-   "earn": 0.15552,
+   "earn": 0.1584,
    "log": [
     "[03:43:00] [IG] Target tidak tersedia, follow gagal",
     "[04:03:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
@@ -818,7 +818,10 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[02:44] [IG] Follow berhasil 1 (on_check)",
+    "[03:04] [IG] Follow berhasil 1 (on_check)",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -1413,7 +1416,8 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -2008,7 +2012,8 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -2603,7 +2608,8 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -3198,7 +3204,8 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -3793,7 +3800,8 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -4388,7 +4396,8 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -4983,7 +4992,8 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -5578,7 +5588,8 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -5586,7 +5597,7 @@
    "name": "@akntb120",
    "kind": "IG:FLW",
    "status": "JALAN",
-   "earn": 0.15408,
+   "earn": 0.15696,
    "log": [
     "[03:43:00] [IG] Target tidak tersedia, follow gagal",
     "[04:03:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
@@ -6174,7 +6185,10 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[02:44] [IG] Follow berhasil 1 (on_check)",
+    "[03:04] [IG] Follow berhasil 1 (on_check)",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -6182,7 +6196,7 @@
    "name": "@akntb130",
    "kind": "IG:FLW",
    "status": "JALAN",
-   "earn": 0.14832,
+   "earn": 0.1512,
    "log": [
     "[03:43:00] [IG] Target tidak tersedia, follow gagal",
     "[04:03:00] [IG] Sesi tidak aktif (halaman login), follow tidak dikerjakan",
@@ -6770,7 +6784,10 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[02:44] [IG] Follow berhasil 1 (on_check)",
+    "[03:04] [IG] Follow berhasil 1 (on_check)",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -7366,7 +7383,10 @@
     "[23:49] [IG] Akun terkonfirmasi",
     "[00:48] [IG] Akun terkonfirmasi",
     "[01:48] [IG] Akun terkonfirmasi",
-    "[02:48] [IG] Akun terkonfirmasi"
+    "[02:48] [IG] Akun terkonfirmasi",
+    "[03:04] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[03:44] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[03:50] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -7677,7 +7697,8 @@
     "[20:32] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
     "[23:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
     "[00:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
-    "[01:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15"
+    "[01:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
+    "[02:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15"
    ]
   }
  ]
