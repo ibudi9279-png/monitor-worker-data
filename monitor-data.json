@@ -1,5 +1,5 @@
 {
- "updated": "2 Jan 2027, 07:48 WIB",
+ "updated": "2 Jan 2027, 08:48 WIB",
  "kurs": 16800,
  "aktif": 10,
  "totalAkun": 13,
@@ -833,7 +833,11 @@
     "[07:06] [IG] Target tidak tersedia, follow gagal",
     "[07:24] [IG] Target tidak tersedia, follow gagal",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Target tidak tersedia, follow gagal",
+    "[08:25] [IG] Target tidak tersedia, follow gagal",
+    "[08:46] [IG] Target tidak tersedia, follow gagal",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -1440,7 +1444,11 @@
     "[07:06] [IG] Slot kosong ronde ini, skip",
     "[07:24] [IG] Slot kosong ronde ini, skip",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Slot kosong ronde ini, skip",
+    "[08:25] [IG] Slot kosong ronde ini, skip",
+    "[08:46] [IG] Slot kosong ronde ini, skip",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -2047,7 +2055,11 @@
     "[07:06] [IG] Slot kosong ronde ini, skip",
     "[07:24] [IG] Slot kosong ronde ini, skip",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Slot kosong ronde ini, skip",
+    "[08:25] [IG] Slot kosong ronde ini, skip",
+    "[08:46] [IG] Slot kosong ronde ini, skip",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -2654,7 +2666,11 @@
     "[07:06] [IG] Slot kosong ronde ini, skip",
     "[07:24] [IG] Slot kosong ronde ini, skip",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Slot kosong ronde ini, skip",
+    "[08:25] [IG] Slot kosong ronde ini, skip",
+    "[08:46] [IG] Slot kosong ronde ini, skip",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -3261,7 +3277,11 @@
     "[07:06] [IG] Slot kosong ronde ini, skip",
     "[07:24] [IG] Slot kosong ronde ini, skip",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Slot kosong ronde ini, skip",
+    "[08:25] [IG] Slot kosong ronde ini, skip",
+    "[08:46] [IG] Slot kosong ronde ini, skip",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -3868,7 +3888,11 @@
     "[07:06] [IG] Slot kosong ronde ini, skip",
     "[07:24] [IG] Slot kosong ronde ini, skip",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Slot kosong ronde ini, skip",
+    "[08:25] [IG] Slot kosong ronde ini, skip",
+    "[08:46] [IG] Slot kosong ronde ini, skip",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -4475,7 +4499,11 @@
     "[07:06] [IG] Slot kosong ronde ini, skip",
     "[07:24] [IG] Slot kosong ronde ini, skip",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Slot kosong ronde ini, skip",
+    "[08:25] [IG] Slot kosong ronde ini, skip",
+    "[08:46] [IG] Slot kosong ronde ini, skip",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -5082,7 +5110,11 @@
     "[07:06] [IG] Slot kosong ronde ini, skip",
     "[07:24] [IG] Slot kosong ronde ini, skip",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Slot kosong ronde ini, skip",
+    "[08:25] [IG] Slot kosong ronde ini, skip",
+    "[08:46] [IG] Slot kosong ronde ini, skip",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -5689,7 +5721,11 @@
     "[07:06] [IG] Dilewati pengawal challenge, skip",
     "[07:24] [IG] Dilewati pengawal challenge, skip",
     "[07:46] [IG] Dilewati pengawal challenge, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Dilewati pengawal challenge, skip",
+    "[08:25] [IG] Dilewati pengawal challenge, skip",
+    "[08:46] [IG] Dilewati pengawal challenge, skip",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -6300,7 +6336,11 @@
     "[07:06] [IG] Target tidak tersedia, follow gagal",
     "[07:24] [IG] Target tidak tersedia, follow gagal",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Target tidak tersedia, follow gagal",
+    "[08:25] [IG] Target tidak tersedia, follow gagal",
+    "[08:46] [IG] Target tidak tersedia, follow gagal",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -6911,7 +6951,11 @@
     "[07:06] [IG] Target tidak tersedia, follow gagal",
     "[07:24] [IG] Target tidak tersedia, follow gagal",
     "[07:46] [IG] Slot kosong ronde ini, skip",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Target tidak tersedia, follow gagal",
+    "[08:25] [IG] Target tidak tersedia, follow gagal",
+    "[08:46] [IG] Target tidak tersedia, follow gagal",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -7523,7 +7567,11 @@
     "[07:06] [IG] Verifikasi manusia, berhenti tanpa klik",
     "[07:24] [IG] Verifikasi manusia, berhenti tanpa klik",
     "[07:46] [IG] Verifikasi manusia, berhenti tanpa klik",
-    "[07:48] [IG] Akun terkonfirmasi"
+    "[07:48] [IG] Akun terkonfirmasi",
+    "[08:04] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[08:25] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[08:46] [IG] Verifikasi manusia, berhenti tanpa klik",
+    "[08:48] [IG] Akun terkonfirmasi"
    ],
    "ok": true
   },
@@ -7837,7 +7885,8 @@
     "[01:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
     "[02:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
     "[05:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
-    "[06:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15"
+    "[06:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15",
+    "[07:31] [IG] Sesi gas masih di halaman login, batch ditahan 0/15"
    ]
   }
  ]
